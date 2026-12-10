@@ -1,5 +1,5 @@
 {
- "note": "DUMMY DATA. Replace names and prices with the real menu; keep this file name and the menu/ folder so the printed QR keeps working.",
+ "note": "DUMMY DATA. Replace names and prices with the real menu; keep this file name and the text-menu/ folder so the printed QR keeps working.",
  "title": "The Old Pals Menu",
  "currency": "THB",
  "banner": "Sample menu. Names and prices are placeholders.",
