@@ -1,0 +1,701 @@
+{
+ "note": "DUMMY DATA. Replace names and prices with the real menu; keep this file name and the text-menu/ folder so the printed QR keeps working.",
+ "title": "The Old Pals Menu",
+ "currency": "THB",
+ "banner": "Sample menu. Names and prices are placeholders.",
+ "footer": "No Service Charge • VAT Included • Credit Card Free of charge",
+ "sections": [
+  {
+   "id": "bites",
+   "title": "Bites",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Sample Bite 1",
+       "th": "ของว่างตัวอย่าง 1",
+       "price": 90
+      },
+      {
+       "name": "Sample Bite 2",
+       "th": "ของว่างตัวอย่าง 2",
+       "price": 100
+      },
+      {
+       "name": "Sample Bite 3",
+       "th": "ของว่างตัวอย่าง 3",
+       "price": 110
+      },
+      {
+       "name": "Sample Bite 4",
+       "th": "ของว่างตัวอย่าง 4",
+       "price": 120
+      },
+      {
+       "name": "Sample Bite 5",
+       "th": "ของว่างตัวอย่าง 5",
+       "price": 130
+      },
+      {
+       "name": "Sample Bite 6",
+       "th": "ของว่างตัวอย่าง 6",
+       "price": 140
+      },
+      {
+       "name": "Sample Bite 7",
+       "th": "ของว่างตัวอย่าง 7",
+       "price": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "side",
+   "title": "Side Dish",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Sample Side Dish 1",
+       "th": "อาหารจานเคียงตัวอย่าง 1",
+       "price": 90
+      },
+      {
+       "name": "Sample Side Dish 2",
+       "th": "อาหารจานเคียงตัวอย่าง 2",
+       "price": 100
+      },
+      {
+       "name": "Sample Side Dish 3",
+       "th": "อาหารจานเคียงตัวอย่าง 3",
+       "price": 110
+      },
+      {
+       "name": "Sample Side Dish 4",
+       "th": "อาหารจานเคียงตัวอย่าง 4",
+       "price": 120
+      },
+      {
+       "name": "Sample Side Dish 5",
+       "th": "อาหารจานเคียงตัวอย่าง 5",
+       "price": 130
+      },
+      {
+       "name": "Sample Side Dish 6",
+       "th": "อาหารจานเคียงตัวอย่าง 6",
+       "price": 140
+      },
+      {
+       "name": "Sample Side Dish 7",
+       "th": "อาหารจานเคียงตัวอย่าง 7",
+       "price": 150
+      },
+      {
+       "name": "Sample Side Dish 8",
+       "th": "อาหารจานเคียงตัวอย่าง 8",
+       "price": 160
+      },
+      {
+       "name": "Sample Side Dish 9",
+       "th": "อาหารจานเคียงตัวอย่าง 9",
+       "price": 170
+      },
+      {
+       "name": "Sample Side Dish 10",
+       "th": "อาหารจานเคียงตัวอย่าง 10",
+       "price": 180
+      },
+      {
+       "name": "Sample Side Dish 11",
+       "th": "อาหารจานเคียงตัวอย่าง 11",
+       "price": 190
+      },
+      {
+       "name": "Sample Side Dish 12",
+       "th": "อาหารจานเคียงตัวอย่าง 12",
+       "price": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "title": "Main",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Sample Main 1",
+       "th": "อาหารจานหลักตัวอย่าง 1",
+       "price": 250
+      },
+      {
+       "name": "Sample Main 2",
+       "th": "อาหารจานหลักตัวอย่าง 2",
+       "price": 270
+      },
+      {
+       "name": "Sample Main 3",
+       "th": "อาหารจานหลักตัวอย่าง 3",
+       "price": 290
+      },
+      {
+       "name": "Sample Main 4",
+       "th": "อาหารจานหลักตัวอย่าง 4",
+       "price": 310
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beer",
+   "title": "Beer",
+   "groups": [
+    {
+     "title": "Thai / Local Lagers",
+     "cols": [
+      "One",
+      "2 for"
+     ],
+     "items": [
+      {
+       "name": "Sample Lager 1 (320 ml)",
+       "th": "เบียร์ตัวอย่าง 1",
+       "prices": [
+        85,
+        160
+       ]
+      },
+      {
+       "name": "Sample Lager 2 (320 ml)",
+       "th": "เบียร์ตัวอย่าง 2",
+       "prices": [
+        120,
+        null
+       ]
+      },
+      {
+       "name": "Sample Lager 3 (320 ml)",
+       "th": "เบียร์ตัวอย่าง 3",
+       "prices": [
+        130,
+        null
+       ]
+      },
+      {
+       "name": "Sample Lager 4 (320 ml)",
+       "th": "เบียร์ตัวอย่าง 4",
+       "prices": [
+        140,
+        null
+       ]
+      },
+      {
+       "name": "Sample Lager 5 (320 ml)",
+       "th": "เบียร์ตัวอย่าง 5",
+       "prices": [
+        150,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Imported Lagers",
+     "items": [
+      {
+       "name": "Sample Import 1 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 1",
+       "price": 110
+      },
+      {
+       "name": "Sample Import 2 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 2",
+       "price": 120
+      },
+      {
+       "name": "Sample Import 3 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 3",
+       "price": 130
+      },
+      {
+       "name": "Sample Import 4 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 4",
+       "price": 140
+      },
+      {
+       "name": "Sample Import 5 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 5",
+       "price": 150
+      },
+      {
+       "name": "Sample Import 6 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 6",
+       "price": 160
+      },
+      {
+       "name": "Sample Import 7 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 7",
+       "price": 170
+      },
+      {
+       "name": "Sample Import 8 (330 ml)",
+       "th": "เบียร์นำเข้าตัวอย่าง 8",
+       "price": 180
+      }
+     ]
+    },
+    {
+     "title": "Craft / Specialty / Wheat",
+     "items": [
+      {
+       "name": "Sample Craft 1 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 1",
+       "price": 160
+      },
+      {
+       "name": "Sample Craft 2 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 2",
+       "price": 170
+      },
+      {
+       "name": "Sample Craft 3 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 3",
+       "price": 180
+      },
+      {
+       "name": "Sample Craft 4 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 4",
+       "price": 190
+      },
+      {
+       "name": "Sample Craft 5 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 5",
+       "price": 200
+      },
+      {
+       "name": "Sample Craft 6 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 6",
+       "price": 210
+      },
+      {
+       "name": "Sample Craft 7 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 7",
+       "price": 220
+      },
+      {
+       "name": "Sample Craft 8 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 8",
+       "price": 230
+      },
+      {
+       "name": "Sample Craft 9 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 9",
+       "price": 240
+      },
+      {
+       "name": "Sample Craft 10 (330 ml)",
+       "th": "คราฟต์เบียร์ตัวอย่าง 10",
+       "price": 250
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "title": "Wine",
+   "groups": [
+    {
+     "title": "By the Glass",
+     "items": [
+      {
+       "name": "Sample Wine Glass 1 (187 ml)",
+       "price": 250
+      },
+      {
+       "name": "Sample Wine Glass 2 (187 ml)",
+       "price": 300
+      }
+     ]
+    },
+    {
+     "title": "Small Bottle",
+     "items": [
+      {
+       "name": "Sample Small Bottle (375 ml)",
+       "price": 500
+      }
+     ]
+    },
+    {
+     "title": "By the Bottle",
+     "items": [
+      {
+       "name": "Sample Wine 1 (750 ml)",
+       "price": 850
+      },
+      {
+       "name": "Sample Wine 2 (750 ml)",
+       "price": 900
+      },
+      {
+       "name": "Sample Wine 3 (750 ml)",
+       "price": 950
+      },
+      {
+       "name": "Sample Wine 4 (750 ml)",
+       "price": 1000
+      },
+      {
+       "name": "Sample Wine 5 (750 ml)",
+       "price": 1050
+      },
+      {
+       "name": "Sample Wine 6 (750 ml)",
+       "price": 1100
+      },
+      {
+       "name": "Sample Wine 7 (750 ml)",
+       "price": 1150
+      },
+      {
+       "name": "Sample Wine 8 (750 ml)",
+       "price": 1200
+      },
+      {
+       "name": "Sample Wine 9 (750 ml)",
+       "price": 1250
+      },
+      {
+       "name": "Sample Wine 10 (750 ml)",
+       "price": 1300
+      },
+      {
+       "name": "Sample Wine 11 (750 ml)",
+       "price": 1350
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brandy",
+   "title": "Brandy",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Sample Brandy 1",
+       "price": 600
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whisky",
+   "title": "Whisky",
+   "groups": [
+    {
+     "cols": [
+      "By the Glass",
+      "By the Bottle"
+     ],
+     "items": [
+      {
+       "name": "Sample Whisky 1",
+       "prices": [
+        "200 (45 ml)",
+        4000
+       ]
+      },
+      {
+       "name": "Sample Whisky 2",
+       "prices": [
+        "400 (45 ml)",
+        5000
+       ]
+      }
+     ]
+    },
+    {
+     "items": [
+      {
+       "name": "Sample Whisky 3 (350 ml)",
+       "price": 800
+      },
+      {
+       "name": "Sample Whisky 4 (350 ml)",
+       "price": 900
+      },
+      {
+       "name": "Sample Whisky 5 (350 ml)",
+       "price": 1000
+      },
+      {
+       "name": "Sample Whisky 6 (350 ml)",
+       "price": 1100
+      },
+      {
+       "name": "Sample Whisky 7 (350 ml)",
+       "price": 1200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mixer",
+   "title": "Mixer",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Sample Mixer 1",
+       "price": 25
+      },
+      {
+       "name": "Sample Mixer 2",
+       "price": 30
+      },
+      {
+       "name": "Sample Mixer 3",
+       "price": 35
+      },
+      {
+       "name": "Sample Mixer 4",
+       "price": 40
+      },
+      {
+       "name": "Sample Ice Bucket (Small / Large)",
+       "price": "30 / 50"
+      },
+      {
+       "name": "Sample Ice Glass",
+       "price": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vodka",
+   "title": "Vodka",
+   "groups": [
+    {
+     "title": "By the Glass",
+     "items": [
+      {
+       "name": "Sample Vodka 1",
+       "price": 300
+      },
+      {
+       "name": "Sample Vodka 2",
+       "price": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corkage",
+   "title": "Corkage Fee",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Sample Corkage (Bottle)",
+       "th": "ค่าเปิดขวดตัวอย่าง",
+       "price": 300
+      },
+      {
+       "name": "Sample Corkage (Flat / Round bottle)",
+       "th": "ค่าเปิดขวดตัวอย่าง",
+       "price": "200-300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dessert",
+   "title": "Dessert",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Sample Dessert 1",
+       "th": "ขนมตัวอย่าง 1",
+       "price": 60
+      },
+      {
+       "name": "Sample Dessert 2",
+       "th": "ขนมตัวอย่าง 2",
+       "price": 75
+      },
+      {
+       "name": "Sample Dessert 3",
+       "th": "ขนมตัวอย่าง 3",
+       "price": 90
+      },
+      {
+       "name": "Sample Dessert 4",
+       "th": "ขนมตัวอย่าง 4",
+       "price": 105
+      },
+      {
+       "name": "Sample Dessert 5",
+       "th": "ขนมตัวอย่าง 5",
+       "price": 120
+      },
+      {
+       "name": "Sample Dessert 6",
+       "th": "ขนมตัวอย่าง 6",
+       "price": 135
+      },
+      {
+       "name": "Sample Dessert 7",
+       "th": "ขนมตัวอย่าง 7",
+       "price": 150
+      },
+      {
+       "name": "Sample Croissant (Plain / Caramel / Chocolate)",
+       "th": "ครัวซองต์ตัวอย่าง",
+       "price": "100 / 115 / 120"
+      },
+      {
+       "name": "Sample Croffle (Plain / Caramel / Chocolate)",
+       "th": "ครอฟเฟิลตัวอย่าง",
+       "price": "50 / 60 / 70"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cocktails",
+   "title": "Cocktails",
+   "groups": [
+    {
+     "title": "Pour me another",
+     "items": [
+      {
+       "name": "Sample Signature 1",
+       "desc": "Spirit | Mixer | Garnish",
+       "price": 270
+      },
+      {
+       "name": "Sample Signature 2",
+       "desc": "Spirit | Mixer | Garnish",
+       "price": 290
+      },
+      {
+       "name": "Sample Signature 3",
+       "desc": "Spirit | Mixer | Garnish",
+       "price": 310
+      },
+      {
+       "name": "Sample Signature 4",
+       "desc": "Spirit | Mixer | Garnish",
+       "price": 330
+      }
+     ]
+    },
+    {
+     "title": "Classic Cocktail",
+     "items": [
+      {
+       "name": "Sample Classic 1",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 230
+      },
+      {
+       "name": "Sample Classic 2",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 240
+      },
+      {
+       "name": "Sample Classic 3",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 250
+      },
+      {
+       "name": "Sample Classic 4",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 220
+      },
+      {
+       "name": "Sample Classic 5",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 230
+      },
+      {
+       "name": "Sample Classic 6",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 240
+      },
+      {
+       "name": "Sample Classic 7",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 250
+      },
+      {
+       "name": "Sample Classic 8",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 220
+      },
+      {
+       "name": "Sample Classic 9",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 230
+      },
+      {
+       "name": "Sample Classic 10",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 240
+      },
+      {
+       "name": "Sample Classic 11",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 250
+      },
+      {
+       "name": "Sample Classic 12",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 220
+      },
+      {
+       "name": "Sample Classic 13",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 230
+      },
+      {
+       "name": "Sample Classic 14",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 240
+      },
+      {
+       "name": "Sample Classic 15",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 250
+      },
+      {
+       "name": "Sample Classic 16",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 220
+      },
+      {
+       "name": "Sample Classic 17",
+       "desc": "Spirit | Juice | Mixer",
+       "price": 230
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
