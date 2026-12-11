@@ -16,6 +16,11 @@
       "name": "Songkran · Promotion Beer ฿100",
       "season": "Songkran",
       "hidden": true
+    },
+    {
+      "id": "double",
+      "name": "Double Deals",
+      "hidden": false
     }
   ],
   "items": [
@@ -133,6 +138,27 @@
       "new": false,
       "image": "tawandang-ipa-bottle-320ml.jpg",
       "description": "Thai IPA, 5.5% ABV, with a hop-forward taste. Brewed by Tawandang Brewery 1999."
+    },
+    {
+      "name": "2 Regency + Any Mixer",
+      "section": "double",
+      "order": 1,
+      "price": 240,
+      "unit": "2 Glasses",
+      "new": false,
+      "image": "regency-mixer-x2.jpg",
+      "description": "Two glasses of Regency brandy, 45 ml each, with any mixer you like."
+    },
+    {
+      "name": "2 Singha Large 620 ml",
+      "section": "double",
+      "order": 2,
+      "price": 250,
+      "was": 280,
+      "unit": "2 Bottles",
+      "new": false,
+      "image": "singha-large-x2.jpg",
+      "description": "Two 620 ml bottles. Thailand's classic pale lager, 5% ABV. By Boon Rawd Brewery."
     }
   ],
   "emptyText": "No promotions right now. Please check back soon."
