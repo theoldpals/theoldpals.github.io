@@ -1,5 +1,5 @@
 {
- "note": "Copied from the printed TOPS menu v15 (the menu is the source of truth). Keep this file name and the text-menu/ folder so the printed QR keeps working.",
+ "note": "Synced from Silom POS: items switched On Sale for mobile-qr (customer QR ordering) and their POS prices, 2026-12-15. Keep this file name and the text-menu/ folder so the printed QR keeps working.",
  "title": "The Old Pals Menu",
  "currency": "THB",
  "footer": "No Service Charge • VAT Included • Credit Card Free of charge",
@@ -11,28 +11,19 @@
     {
      "items": [
       {
-       "name": "Back to 19's (Roasted Mixed Nuts)",
-       "th": "ถั่วรวมซิกเนเจอร์ 19's ชนิด",
+       "name": "Back to 19's (Roasted mixed nuts)",
        "price": 150
       },
       {
        "name": "Back to Basic (Roasted Peanuts)",
-       "th": "ถั่วลิสงคั่ว",
        "price": 90
       },
       {
-       "name": "Greenday (Pan-Seared Edamame)",
-       "th": "ถั่วแระญี่ปุ่นย่างไฟ",
+       "name": "Greenday",
        "price": 90
       },
       {
-       "name": "Chips",
-       "th": "มันฝรั่งทอด",
-       "price": 90
-      },
-      {
-       "name": "Onion Ring",
-       "th": "หอมทอด",
+       "name": "Onion ring",
        "price": 120
       },
       {
@@ -61,12 +52,11 @@
        "price": 90
       },
       {
-       "name": "BBQ Chicken wings",
-       "th": "ปีกไก่บาร์บีคิว",
+       "name": "BBQ Chicken Wings (5 Pcs.)",
        "price": 150
       },
       {
-       "name": "Fried Chicken Ribs with Fish Sauce",
+       "name": "8pcs Fried chicken wings with Fish sauce",
        "th": "ปีกไก่เจ้าคุณปู่",
        "price": 150
       },
@@ -77,7 +67,6 @@
       },
       {
        "name": "Fish & Chips",
-       "th": "ฟิชแอนด์ชิปส์",
        "price": 180
       },
       {
@@ -87,7 +76,6 @@
       },
       {
        "name": "Baked Spinach Cheese & Bacon",
-       "th": "ผักโขมอบชีส",
        "price": 135
       },
       {
@@ -96,24 +84,14 @@
        "price": 180
       },
       {
-       "name": "Grilled Picanha Beef (150g)",
-       "th": "เนื้อพิคานย่าย่างกระทะ",
+       "name": "Sausage spicy salad",
+       "th": "ยำไส้กรอก",
+       "price": 220
+      },
+      {
+       "name": "Grilled Picanha",
+       "th": "พิคานย่าย่างกระทะ",
        "price": 270
-      },
-      {
-       "name": "Fettuccine Rosé Sauce -Sausage",
-       "th": "เฟตตูชินีซอสโรเซ่และไส้กรอก",
-       "price": 190
-      },
-      {
-       "name": "Fettuccine Truffle Sauce -Ham",
-       "th": "เฟตตูชินีซอสทรัฟเฟิลและแฮม",
-       "price": 190
-      },
-      {
-       "name": "Pizza Fritta with Ham (Traditional Neapolitan fried pizza)",
-       "th": "พิซซ่าทอด",
-       "price": 320
       }
      ]
     }
@@ -126,24 +104,58 @@
     {
      "items": [
       {
-       "name": "Mixed Grilled Sausages (Pork &Chicken)",
-       "th": "ไส้กรอกรวมย่าง (หมู&ไก่)",
+       "name": "Mixed Grilled Sausages (Pork & Chicken) (5 Pcs)",
        "price": 300
       },
       {
-       "name": "Grilled Sea Bass Steak",
-       "th": "สเต็กปลากะพง",
-       "price": 250
+       "name": "Grilled Pangasius Steak",
+       "th": "สเต็กปลาแพนกาเซียส",
+       "price": 200
       },
       {
-       "name": "Picanha Beef Steak (150g)",
-       "th": "สเต็กเนื้อพิคานย่า",
-       "price": 350
-      },
-      {
-       "name": "Grilled Salmon (120-140g)",
-       "th": "แซลมอนย่างเกลือ",
+       "name": "Grilled Salmon steak",
+       "th": "สเต็กปลาแซลม่อน",
        "price": 270
+      },
+      {
+       "name": "Picanha Beef Steak (150g.)",
+       "price": 350
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dimsum",
+   "title": "Dimsum",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "จีบกุ้ง",
+       "price": 65
+      },
+      {
+       "name": "จีบหมู",
+       "price": 55
+      },
+      {
+       "name": "สาหร่ายห่อกุ้ง",
+       "price": 65
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offers",
+   "title": "Special offers",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "2 glasses of Regency, any mixer (45 ml. x 2 glasses)",
+       "price": 240
       }
      ]
     }
@@ -154,150 +166,121 @@
    "title": "Beer",
    "groups": [
     {
-     "title": "Thai / Local Lagers",
-     "cols": [
-      "One",
-      "2 for"
-     ],
      "items": [
       {
-       "name": "Singha Beer (320 ml)",
-       "th": "สิงห์ ขวด 320 มล.",
-       "prices": [
-        85,
-        160
-       ]
+       "name": "Singha Small",
+       "price": 85
       },
       {
-       "name": "Singha Beer (620 ml)",
-       "th": "สิงห์ ขวด 620 มล.",
-       "prices": [
-        140,
-        null
-       ]
+       "name": "Singha Large",
+       "price": 140
       },
       {
-       "name": "Federbrau (320 ml)",
-       "th": "เฟเดอร์บรอย ขวด 320 มล.",
-       "prices": [
-        100,
-        null
-       ]
-      },
-      {
-       "name": "Phuket Island Beer (320 ml)",
-       "th": "ภูเก็ตเบียร์ ขวด 320 มล.",
-       "prices": [
-        100,
-        null
-       ]
-      },
-      {
-       "name": "Pattaya Beach Beer (320 ml)",
-       "th": "พัทยาเบียร์ ขวด 320 มล.",
-       "prices": [
-        100,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Imported Lagers",
-     "items": [
-      {
-       "name": "Budweiser (330 ml)",
-       "th": "บัดไวเซอร์ ขวด 330 มล.",
+       "name": "Phuket island beer",
        "price": 100
       },
       {
-       "name": "Budweiser Magnum (500 ml)",
-       "th": "บัดไวเซอร์แม็กนั่ม กระป๋อง 500 มล.",
-       "price": 160
+       "name": "Pattaya beach beer",
+       "price": 100
       },
       {
-       "name": "Asahi Super DRY (330 ml)",
-       "th": "อาซาฮี ซุปเปอร์ดราย ขวด 330 มล.",
+       "name": "Tawandang IPA Bottle 320 ml.",
+       "price": 100
+      },
+      {
+       "name": "Budweiser 330ml",
+       "price": 100
+      },
+      {
+       "name": "Heineken Small Bottle 325 ml.",
+       "price": 100
+      },
+      {
+       "name": "Asahi Super DRY Bottle (330 ml)",
        "price": 130
       },
       {
-       "name": "Kirin Ichiban (330 ml)",
-       "th": "คิริน อิชิบัน ขวด 330 มล.",
+       "name": "KIRIN Ichiban 330ml",
        "price": 140
       },
       {
-       "name": "Stella Artois (310 ml)",
-       "th": "สเตลล่า อาทัวร์ ขวด 310 มล.",
+       "name": "Stella Artois 310ml",
        "price": 140
       },
       {
-       "name": "Corona Extra (330 ml)",
-       "th": "โคโรน่า เอ็กซ์ตร้า ขวด 330 มล.",
+       "name": "Tsingtao 330 ml.",
+       "price": 140
+      },
+      {
+       "name": "Budweiser Magnum 500 ml.",
        "price": 160
       },
       {
-       "name": "Sapporo Beer (330 ml)",
-       "th": "ซัปโปโรเบียร์ 330 มล.",
+       "name": "Corona Extra 330ml",
        "price": 160
       },
       {
-       "name": "Sapporo Beer Can (330 ml)",
-       "th": "ซัปโปโรเบียร์ กระป๋อง 330 มล.",
+       "name": "Beerlao IPA 330ml",
+       "price": 160
+      },
+      {
+       "name": "Knott hard iced tea",
+       "price": 160
+      },
+      {
+       "name": "Sapporo beer (can) 330 ml.",
        "price": 170
-      }
-     ]
-    },
-    {
-     "title": "Craft / Specialty / Wheat",
-     "items": [
+      },
       {
-       "name": "Snowy IPA (490 ml)",
-       "th": "สโนวี่ ไอพีเอ กระป๋อง 490 มล.",
+       "name": "SNOWY IPA 490ml",
        "price": 170
       },
       {
-       "name": "Beerlao IPA (330 ml)",
-       "th": "เบียร์ลาว 330 มล.",
-       "price": 160
-      },
-      {
-       "name": "VEDETT Extra White / Rose' (330 ml)",
-       "th": "เวเด็ต เอ็กซ์ตร้า ทุกรส 330 มล.",
+       "name": "VEDETT EXTRA WHITE 330 ml.",
        "price": 180
       },
       {
-       "name": "MAHOU IPA (330 ml)",
-       "th": "มาฮู IPA 330 มล.",
+       "name": "VEDETT EXTRA ROSE 330 ml.",
+       "price": 180
+      },
+      {
+       "name": "Hoegaarden Rosée 500ml",
        "price": 190
       },
       {
-       "name": "Brooklyn IPA (330 ml)",
-       "th": "บรูคลิน ไอพีเอ ขวด 330 มล.",
-       "price": 220
-      },
-      {
-       "name": "Tawandang IPA (320 ml)",
-       "th": "ตะวันแดง ไอพีเอ ขวด 320 มล.",
-       "price": 100
-      },
-      {
-       "name": "Hoegaarden (500 ml) all flavours",
-       "th": "โฮการ์เด้น กระป๋อง 500 มล. ทุกรส",
+       "name": "Hoegaarden Peach 500ml",
        "price": 190
       },
       {
-       "name": "Franziskaner Naturtrüb / Dunkle (500 ml)",
-       "th": "ฟรานซิสคานเนอร์ 500 มล.",
+       "name": "Hoegaarden Citrus Twist 500ml (can)",
+       "price": 190
+      },
+      {
+       "name": "Franziskaner Naturtrüb 500ml",
        "price": 250
       },
       {
-       "name": "Paulaner Weissbier (500 ml)",
-       "th": "พอลลาเนอร์ ขวด 500 มล.",
+       "name": "Franziskaner Dunkle 500ml",
+       "price": 250
+      },
+      {
+       "name": "Paulaner Weissbier 500ml",
        "price": 320
       },
       {
-       "name": "BROTHERS Cider (500 ml) Alc 4%",
-       "th": "บราเดอร์ไซเดอร์ ขวด 500 มล.",
+       "name": "Paulaner Münchner Hell",
+       "price": 320
+      },
+      {
+       "name": "Paulaner Oktoberfest Bier",
+       "price": 320
+      },
+      {
+       "name": "BROTHERS Cider Raspberry & Lime 0.5 L Alc4%",
+       "price": 320
+      },
+      {
+       "name": "BROTHERS Cider Orange & Lemon 0.5 L Alc4%",
        "price": 320
       }
      ]
@@ -309,139 +292,163 @@
    "title": "Wine",
    "groups": [
     {
-     "title": "By the Glass",
      "items": [
       {
-       "name": "Angove Long Row - Cabernet Sauvignon (187 ml)",
-       "price": 250
+       "name": "Riunite Lambrusco (187 ml)",
+       "th": "ริวนิเต้ แลมบรัสโก",
+       "price": 320
       },
       {
-       "name": "Riunite - Lambrusco (187 ml)",
-       "price": 320
-      }
-     ]
-    },
-    {
-     "title": "Small Bottle",
-     "items": [
-      {
-       "name": "Jacob's Creek - Shiraz Cabernet (375 ml)",
+       "name": "Jacobs Creek - Shiraz Cabernet 375ml.",
        "price": 580
-      }
-     ]
-    },
-    {
-     "title": "By the Bottle",
-     "items": [
+      },
       {
-       "name": "Jacob's Creek Classic - Cabernet Sauvignon / Merlot / Shiraz (750 ml)",
+       "name": "JACOB'S CREEK Classic - Cabernet Sauvignon 750 ml.",
        "price": 850
       },
       {
-       "name": "Yellow Tail - Cabernet Sauvignon / Merlot / Shiraz (750 ml)",
+       "name": "JACOB'S CREEK Classic - Chardonnay 750ml.",
+       "price": 850
+      },
+      {
+       "name": "Two Oceans Cabernet Sauvignon Merlot",
+       "price": 850
+      },
+      {
+       "name": "Two Oceans Sauvignon Blanc",
+       "price": 850
+      },
+      {
+       "name": "Yellow Tail Cabernet Sauvignon",
        "price": 900
       },
       {
-       "name": "Piccini Pinocchio (750 ml)",
+       "name": "Piccini Pinocchio 750ml 13%",
        "price": 950
       },
       {
-       "name": "Cranswick Estate - Cabernet Sauvignon",
+       "name": "MONTES Chardonnay",
        "price": 1200
       },
       {
-       "name": "Aubert & Mathieu Marie Antoinette Corbières",
-       "price": 1400
+       "name": "MONTES Merlot",
+       "price": 1200
       },
       {
-       "name": "Robert Mondavi Private Selection Cabernet Sauvignon / Merlot",
+       "name": "Robert Mondavi Vint Cabernet Sauvignon",
        "price": 1500
       },
       {
-       "name": "Jacob's Creek Classic - Chardonnay (750 ml)",
-       "price": 850
+       "name": "Robert Mondavi Vint Merlot",
+       "price": 1500
       },
       {
-       "name": "Montes - Chardonnay (750 ml)",
-       "price": 1200
-      },
-      {
-       "name": "Montes - Merlot (750 ml)",
-       "price": 1200
-      },
-      {
-       "name": "Two Oceans - Cabernet Sauvignon Merlot (750 ml)",
-       "price": 850
-      },
-      {
-       "name": "Two Oceans - Sauvignon Blanc (750 ml)",
-       "price": 850
+       "name": "Robert Mondavi Private Selection Cabernet Sauvignon Aged in Bourbon Barrels",
+       "price": 1750
       }
      ]
     }
    ]
   },
   {
-   "id": "brandy",
-   "title": "Brandy",
+   "id": "spirits",
+   "title": "Spirits",
    "groups": [
     {
      "items": [
       {
-       "name": "Thai Brandy Regency",
-       "price": 600
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "whisky",
-   "title": "Whisky",
-   "groups": [
-    {
-     "cols": [
-      "By the Glass",
-      "By the Bottle"
-     ],
-     "items": [
-      {
-       "name": "Bowmore Scotch Whisky (15 Yrs)",
-       "prices": [
-        "220 (45 ml)",
-        3500
-       ]
+       "name": "Smirnoff Kyoho Grape",
+       "price": 190
       },
       {
-       "name": "Talisker Scotch Whisky (10 Yrs)",
-       "prices": [
-        "450 (45 ml)",
-        4500
-       ]
-      }
-     ]
-    },
-    {
-     "items": [
-      {
-       "name": "Jameson Irish Whisky 200ml",
+       "name": "Jameson Irish Whiskey 200ml",
        "price": 550
       },
       {
-       "name": "Johnnie Walker Red Label Whisky 350ml",
+       "name": "Thai Brandy Regency (Flat bottle, 350 ml.)",
+       "price": 600
+      },
+      {
+       "name": "Johnnie Walker Red Label Whisky 35cl.",
        "price": 650
       },
       {
-       "name": "Johnnie Walker Black Label Whisky 350ml",
+       "name": "Johnnie Walker Black Label 350ml.",
        "price": 950
       },
       {
-       "name": "Jack Daniel's Tennessee Whiskey 375ml",
+       "name": "Jack Daniel's Tennessee Whiskey 37.5cl",
        "price": 950
       },
       {
-       "name": "Jack Daniel's Honey 350ml",
+       "name": "Jack Daniel's Honey",
        "price": 1050
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cocktails",
+   "title": "Cocktails",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "Mojito Virgin",
+       "price": 150
+      },
+      {
+       "name": "Regency On the rock (no mixer)",
+       "price": 160
+      },
+      {
+       "name": "Daiquiri",
+       "price": 220
+      },
+      {
+       "name": "Bee's Knees",
+       "price": 220
+      },
+      {
+       "name": "Screwdriver",
+       "price": 220
+      },
+      {
+       "name": "GIN Fizz",
+       "price": 220
+      },
+      {
+       "name": "Whiskey Sour",
+       "price": 250
+      },
+      {
+       "name": "Margarita",
+       "price": 250
+      },
+      {
+       "name": "Sky Kamikaze",
+       "price": 250
+      },
+      {
+       "name": "Long Island",
+       "price": 250
+      },
+      {
+       "name": "Cosmopolitan",
+       "price": 250
+      },
+      {
+       "name": "Espresso Martini",
+       "price": 290
+      },
+      {
+       "name": "White Russian",
+       "price": 290
+      },
+      {
+       "name": "Absinthe Traditional Serve",
+       "price": 390
       }
      ]
     }
@@ -454,67 +461,44 @@
     {
      "items": [
       {
+       "name": "Coke",
+       "price": 30
+      },
+      {
+       "name": "Coke Zero",
+       "price": 30
+      },
+      {
+       "name": "Schweppes",
+       "price": 35
+      },
+      {
+       "name": "Schweppes Manow Soda Zero",
+       "price": 35
+      },
+      {
+       "name": "Soda",
+       "price": 25
+      },
+      {
+       "name": "Water",
+       "price": 25
+      },
+      {
        "name": "Bundaberg Root Beer",
        "price": 150
       },
       {
-       "name": "Coke / Coke Zero",
+       "name": "Ice Bucket",
        "price": 30
       },
       {
-       "name": "Schweppes / Schweppes Zero",
-       "price": 35
+       "name": "Ice Bucket (Large)",
+       "price": 50
       },
       {
-       "name": "Soda / Water",
-       "price": 25
-      },
-      {
-       "name": "Ice Bucket (Small / Large)",
-       "price": "30 / 50"
-      },
-      {
-       "name": "Ice Glass",
+       "name": "Ice glass",
        "price": 5
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "vodka",
-   "title": "Vodka",
-   "groups": [
-    {
-     "title": "By the Glass",
-     "items": [
-      {
-       "name": "Gilbey's",
-       "price": 300
-      },
-      {
-       "name": "Smirnoff No.21",
-       "price": 300
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "corkage",
-   "title": "Corkage Fee",
-   "groups": [
-    {
-     "items": [
-      {
-       "name": "Wine (Bottle)",
-       "th": "ค่าเปิดไวน์",
-       "price": 300
-      },
-      {
-       "name": "Spirit / Whisky Flat bottle / Bottle",
-       "th": "ค่าเปิดขวด แบน/กลม",
-       "price": "200-300"
       }
      ]
     }
@@ -527,170 +511,30 @@
     {
      "items": [
       {
-       "name": "Glenonchy's Burnt Cheesecake",
-       "th": "ชีสเค้กหน้าไหม้",
-       "price": 150
+       "name": "Glenonchy's Burnt Cheese Cake",
+       "price": 170
       },
       {
        "name": "Caramel Dark Chocolate Tart",
-       "th": "ทาร์ตชอคโกแลตคาราเมล",
-       "price": 150
+       "price": 170
       },
       {
        "name": "Fruitcake",
-       "th": "ฟรุ๊ตเค้ก",
-       "price": 120
-      },
-      {
-       "name": "Double Dark Chocolate Cookies",
-       "th": "คุกกี้นิ่มดับเบิ้ลดาร์คชอคโกแลต",
-       "price": 85
-      },
-      {
-       "name": "Scone",
-       "th": "สโคน",
-       "price": 60
-      },
-      {
-       "name": "Biscoff Caramel Cheesecake",
-       "th": "ชีสเค้กบิสคอฟคาราเมล",
-       "price": 180
-      },
-      {
-       "name": "Croissant (Plain / Caramel / Chocolate)",
-       "th": "ครัวซองต์",
-       "price": "100 / 115 / 120"
-      },
-      {
-       "name": "Ham & Cheese Croissant",
-       "th": "ครัวซองต์แฮมชีส",
        "price": 140
-      },
-      {
-       "name": "Croffle (Plain / Caramel / Chocolate)",
-       "th": "ครอฟเฟิล",
-       "price": "50 / 60 / 70"
       }
      ]
     }
    ]
   },
   {
-   "id": "cocktails",
-   "title": "Cocktails",
+   "id": "coffee",
+   "title": "Coffee",
    "groups": [
     {
-     "title": "Pour me another",
      "items": [
       {
-       "name": "The Old Pals",
-       "desc": "Special Green Fairy | Gin | Campari | Dry Vermouth",
-       "price": 350
-      },
-      {
-       "name": "Red Shed",
-       "desc": "Gin | Homemade Strawberry Jam | Lime Juice | Sparkling water",
-       "price": 300
-      },
-      {
-       "name": "Feel The South",
-       "desc": "Vodka | Manuka leaf | Honey | Salty",
-       "price": 300
-      },
-      {
-       "name": "Mojito - Fresh Organic Mint",
-       "desc": "Rum | Fresh Mint | Lime Juice",
-       "price": 220
-      }
-     ]
-    },
-    {
-     "title": "Classic Cocktail",
-     "items": [
-      {
-       "name": "Daiquiri",
-       "desc": "Rum | Lime Juice",
-       "price": 220
-      },
-      {
-       "name": "Cosmopolitan",
-       "desc": "Vodka | Orange & Lime Juice | Mixed-Berry",
-       "price": 250
-      },
-      {
-       "name": "Screwdriver",
-       "desc": "Vodka | Orange Juice | Lime juice",
-       "price": 220
-      },
-      {
-       "name": "Cuba Libre",
-       "desc": "Rum | Lime Juice | Coke",
-       "price": 220
-      },
-      {
-       "name": "Bee's Knees",
-       "desc": "Gin | Lime Juice | Honey",
-       "price": 220
-      },
-      {
-       "name": "Old-Fashioned",
-       "desc": "Whisky/Bourbon | Angostura",
-       "price": 250
-      },
-      {
-       "name": "Whisky Sour",
-       "desc": "Whisky | Lemon Juice | Egg White",
-       "price": 250
-      },
-      {
-       "name": "Margarita",
-       "desc": "Tequila | Triple Sec | Lime Juice",
-       "price": 250
-      },
-      {
-       "name": "Long Island",
-       "desc": "Vodka | Gin | Rum | Tequila | Triple Sec | Lemon Juice | Coke",
-       "price": 250
-      },
-      {
-       "name": "Americano",
-       "desc": "Campari | Sweet Red Vermouth | Sparkling water",
-       "price": 250
-      },
-      {
-       "name": "Pink Lady",
-       "desc": "Gin | Triple Sec | Lime Juice | Grenadine | Egg White",
-       "price": 250
-      },
-      {
-       "name": "Negroni",
-       "desc": "Gin | Campari | Sweet Vermouth",
-       "price": 300
-      },
-      {
-       "name": "Sky Kamikaze",
-       "desc": "Vodka | Blue Curacao | Triple Sec | Lime Juice",
-       "price": 250
-      },
-      {
-       "name": "Espresso Martini",
-       "desc": "Vodka | Kahlúa | Espresso shot",
-       "price": 290
-      },
-      {
-       "name": "Death in the afternoon",
-       "desc": "Absinthe | Champagne",
-       "price": 320
-      },
-      {
-       "name": "Green Beast",
-       "desc": "Absinthe | Lime Juice | Chilled water | Cucumber slices",
-       "price": 350
-      },
-      {
-       "name": "Absinthe Traditional",
-       "desc": "Absinthe | Sugar cube | Chilled water",
-       "price": 390
+       "name": "Hot-Cappuccino",
+       "price": 90
       }
      ]
     }
