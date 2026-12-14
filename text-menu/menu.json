@@ -1,5 +1,5 @@
 {
- "note": "Synced from Silom POS: items switched On Sale for mobile-qr (customer QR ordering) and their POS prices, 2026-12-15. Keep this file name and the text-menu/ folder so the printed QR keeps working.",
+ "note": "Synced from Silom POS: items switched On Sale for mobile-qr (customer QR ordering) and their POS prices, 2026-12-15. Keep this file name and the text-menu/ folder so the printed QR keeps working. Thai names (th) from printed menu v15 where the item matches; Silom POS stays the main data.",
  "title": "The Old Pals Menu",
  "currency": "THB",
  "footer": "No Service Charge • VAT Included • Credit Card Free of charge",
@@ -12,19 +12,23 @@
      "items": [
       {
        "name": "Back to 19's (Roasted mixed nuts)",
-       "price": 150
+       "price": 150,
+       "th": "ถั่วรวมซิกเนเจอร์ 19's ชนิด"
       },
       {
        "name": "Back to Basic (Roasted Peanuts)",
-       "price": 90
+       "price": 90,
+       "th": "ถั่วลิสงคั่ว"
       },
       {
        "name": "Greenday",
-       "price": 90
+       "price": 90,
+       "th": "ถั่วแระญี่ปุ่นย่างไฟ"
       },
       {
        "name": "Onion ring",
-       "price": 120
+       "price": 120,
+       "th": "หอมทอด"
       },
       {
        "name": "Fried Chicken Cartilage",
@@ -53,7 +57,8 @@
       },
       {
        "name": "BBQ Chicken Wings (5 Pcs.)",
-       "price": 150
+       "price": 150,
+       "th": "ปีกไก่บาร์บีคิว"
       },
       {
        "name": "8pcs Fried chicken wings with Fish sauce",
@@ -67,7 +72,8 @@
       },
       {
        "name": "Fish & Chips",
-       "price": 180
+       "price": 180,
+       "th": "ฟิชแอนด์ชิปส์"
       },
       {
        "name": "Fish & Chips (Sea Bass)",
@@ -76,7 +82,8 @@
       },
       {
        "name": "Baked Spinach Cheese & Bacon",
-       "price": 135
+       "price": 135,
+       "th": "ผักโขมอบชีส"
       },
       {
        "name": "Roasted Meat Spicy Salad",
@@ -105,7 +112,8 @@
      "items": [
       {
        "name": "Mixed Grilled Sausages (Pork & Chicken) (5 Pcs)",
-       "price": 300
+       "price": 300,
+       "th": "ไส้กรอกรวมย่าง (หมู&ไก่)"
       },
       {
        "name": "Grilled Pangasius Steak",
@@ -119,7 +127,8 @@
       },
       {
        "name": "Picanha Beef Steak (150g.)",
-       "price": 350
+       "price": 350,
+       "th": "สเต็กเนื้อพิคานย่า"
       }
      ]
     }
@@ -169,27 +178,33 @@
      "items": [
       {
        "name": "Singha Small",
-       "price": 85
+       "price": 85,
+       "th": "สิงห์ ขวด 320 มล."
       },
       {
        "name": "Singha Large",
-       "price": 140
+       "price": 140,
+       "th": "สิงห์ ขวด 620 มล."
       },
       {
        "name": "Phuket island beer",
-       "price": 100
+       "price": 100,
+       "th": "ภูเก็ตเบียร์ ขวด 320 มล."
       },
       {
        "name": "Pattaya beach beer",
-       "price": 100
+       "price": 100,
+       "th": "พัทยาเบียร์ ขวด 320 มล."
       },
       {
        "name": "Tawandang IPA Bottle 320 ml.",
-       "price": 100
+       "price": 100,
+       "th": "ตะวันแดง ไอพีเอ ขวด 320 มล."
       },
       {
        "name": "Budweiser 330ml",
-       "price": 100
+       "price": 100,
+       "th": "บัดไวเซอร์ ขวด 330 มล."
       },
       {
        "name": "Heineken Small Bottle 325 ml.",
@@ -197,15 +212,18 @@
       },
       {
        "name": "Asahi Super DRY Bottle (330 ml)",
-       "price": 130
+       "price": 130,
+       "th": "อาซาฮี ซุปเปอร์ดราย ขวด 330 มล."
       },
       {
        "name": "KIRIN Ichiban 330ml",
-       "price": 140
+       "price": 140,
+       "th": "คิริน อิชิบัน ขวด 330 มล."
       },
       {
        "name": "Stella Artois 310ml",
-       "price": 140
+       "price": 140,
+       "th": "สเตลล่า อาทัวร์ ขวด 310 มล."
       },
       {
        "name": "Tsingtao 330 ml.",
@@ -213,15 +231,18 @@
       },
       {
        "name": "Budweiser Magnum 500 ml.",
-       "price": 160
+       "price": 160,
+       "th": "บัดไวเซอร์แม็กนั่ม กระป๋อง 500 มล."
       },
       {
        "name": "Corona Extra 330ml",
-       "price": 160
+       "price": 160,
+       "th": "โคโรน่า เอ็กซ์ตร้า ขวด 330 มล."
       },
       {
        "name": "Beerlao IPA 330ml",
-       "price": 160
+       "price": 160,
+       "th": "เบียร์ลาว 330 มล."
       },
       {
        "name": "Knott hard iced tea",
@@ -229,43 +250,53 @@
       },
       {
        "name": "Sapporo beer (can) 330 ml.",
-       "price": 170
+       "price": 170,
+       "th": "ซัปโปโรเบียร์ กระป๋อง 330 มล."
       },
       {
        "name": "SNOWY IPA 490ml",
-       "price": 170
+       "price": 170,
+       "th": "สโนวี่ ไอพีเอ กระป๋อง 490 มล."
       },
       {
        "name": "VEDETT EXTRA WHITE 330 ml.",
-       "price": 180
+       "price": 180,
+       "th": "เวเด็ต เอ็กซ์ตร้า 330 มล."
       },
       {
        "name": "VEDETT EXTRA ROSE 330 ml.",
-       "price": 180
+       "price": 180,
+       "th": "เวเด็ต เอ็กซ์ตร้า 330 มล."
       },
       {
        "name": "Hoegaarden Rosée 500ml",
-       "price": 190
+       "price": 190,
+       "th": "โฮการ์เด้น กระป๋อง 500 มล."
       },
       {
        "name": "Hoegaarden Peach 500ml",
-       "price": 190
+       "price": 190,
+       "th": "โฮการ์เด้น กระป๋อง 500 มล."
       },
       {
        "name": "Hoegaarden Citrus Twist 500ml (can)",
-       "price": 190
+       "price": 190,
+       "th": "โฮการ์เด้น กระป๋อง 500 มล."
       },
       {
        "name": "Franziskaner Naturtrüb 500ml",
-       "price": 250
+       "price": 250,
+       "th": "ฟรานซิสคานเนอร์ 500 มล."
       },
       {
        "name": "Franziskaner Dunkle 500ml",
-       "price": 250
+       "price": 250,
+       "th": "ฟรานซิสคานเนอร์ 500 มล."
       },
       {
        "name": "Paulaner Weissbier 500ml",
-       "price": 320
+       "price": 320,
+       "th": "พอลลาเนอร์ ขวด 500 มล."
       },
       {
        "name": "Paulaner Münchner Hell",
@@ -277,11 +308,13 @@
       },
       {
        "name": "BROTHERS Cider Raspberry & Lime 0.5 L Alc4%",
-       "price": 320
+       "price": 320,
+       "th": "บราเดอร์ไซเดอร์ ขวด 500 มล."
       },
       {
        "name": "BROTHERS Cider Orange & Lemon 0.5 L Alc4%",
-       "price": 320
+       "price": 320,
+       "th": "บราเดอร์ไซเดอร์ ขวด 500 มล."
       }
      ]
     }
@@ -512,15 +545,18 @@
      "items": [
       {
        "name": "Glenonchy's Burnt Cheese Cake",
-       "price": 170
+       "price": 170,
+       "th": "ชีสเค้กหน้าไหม้"
       },
       {
        "name": "Caramel Dark Chocolate Tart",
-       "price": 170
+       "price": 170,
+       "th": "ทาร์ตชอคโกแลตคาราเมล"
       },
       {
        "name": "Fruitcake",
-       "price": 140
+       "price": 140,
+       "th": "ฟรุ๊ตเค้ก"
       }
      ]
     }
