@@ -1,8 +1,7 @@
 {
- "note": "DUMMY DATA. Replace names and prices with the real menu; keep this file name and the text-menu/ folder so the printed QR keeps working.",
+ "note": "Copied from the printed TOPS menu v15 (the menu is the source of truth). Keep this file name and the text-menu/ folder so the printed QR keeps working.",
  "title": "The Old Pals Menu",
  "currency": "THB",
- "banner": "Sample menu. Names and prices are placeholders.",
  "footer": "No Service Charge • VAT Included • Credit Card Free of charge",
  "sections": [
   {
@@ -12,39 +11,39 @@
     {
      "items": [
       {
-       "name": "Sample Bite 1",
-       "th": "ของว่างตัวอย่าง 1",
+       "name": "Back to 19's (Roasted Mixed Nuts)",
+       "th": "ถั่วรวมซิกเนเจอร์ 19's ชนิด",
+       "price": 150
+      },
+      {
+       "name": "Back to Basic (Roasted Peanuts)",
+       "th": "ถั่วลิสงคั่ว",
        "price": 90
       },
       {
-       "name": "Sample Bite 2",
-       "th": "ของว่างตัวอย่าง 2",
-       "price": 100
+       "name": "Greenday (Pan-Seared Edamame)",
+       "th": "ถั่วแระญี่ปุ่นย่างไฟ",
+       "price": 90
       },
       {
-       "name": "Sample Bite 3",
-       "th": "ของว่างตัวอย่าง 3",
-       "price": 110
+       "name": "Chips",
+       "th": "มันฝรั่งทอด",
+       "price": 90
       },
       {
-       "name": "Sample Bite 4",
-       "th": "ของว่างตัวอย่าง 4",
+       "name": "Onion Ring",
+       "th": "หอมทอด",
        "price": 120
       },
       {
-       "name": "Sample Bite 5",
-       "th": "ของว่างตัวอย่าง 5",
-       "price": 130
+       "name": "Fried Chicken Cartilage",
+       "th": "เอ็นข้อไก่ทอด",
+       "price": 120
       },
       {
-       "name": "Sample Bite 6",
-       "th": "ของว่างตัวอย่าง 6",
-       "price": 140
-      },
-      {
-       "name": "Sample Bite 7",
-       "th": "ของว่างตัวอย่าง 7",
-       "price": 150
+       "name": "Fried Chicken Cartilage Naem",
+       "th": "แหนมเอ็นข้อไก่ทอด",
+       "price": 120
       }
      ]
     }
@@ -57,64 +56,64 @@
     {
      "items": [
       {
-       "name": "Sample Side Dish 1",
-       "th": "อาหารจานเคียงตัวอย่าง 1",
+       "name": "Butter-Grilled Mushrooms",
+       "th": "เห็ดย่างเนย",
        "price": 90
       },
       {
-       "name": "Sample Side Dish 2",
-       "th": "อาหารจานเคียงตัวอย่าง 2",
-       "price": 100
-      },
-      {
-       "name": "Sample Side Dish 3",
-       "th": "อาหารจานเคียงตัวอย่าง 3",
-       "price": 110
-      },
-      {
-       "name": "Sample Side Dish 4",
-       "th": "อาหารจานเคียงตัวอย่าง 4",
-       "price": 120
-      },
-      {
-       "name": "Sample Side Dish 5",
-       "th": "อาหารจานเคียงตัวอย่าง 5",
-       "price": 130
-      },
-      {
-       "name": "Sample Side Dish 6",
-       "th": "อาหารจานเคียงตัวอย่าง 6",
-       "price": 140
-      },
-      {
-       "name": "Sample Side Dish 7",
-       "th": "อาหารจานเคียงตัวอย่าง 7",
+       "name": "BBQ Chicken wings",
+       "th": "ปีกไก่บาร์บีคิว",
        "price": 150
       },
       {
-       "name": "Sample Side Dish 8",
-       "th": "อาหารจานเคียงตัวอย่าง 8",
-       "price": 160
+       "name": "Fried Chicken Ribs with Fish Sauce",
+       "th": "ปีกไก่เจ้าคุณปู่",
+       "price": 150
       },
       {
-       "name": "Sample Side Dish 9",
-       "th": "อาหารจานเคียงตัวอย่าง 9",
-       "price": 170
-      },
-      {
-       "name": "Sample Side Dish 10",
-       "th": "อาหารจานเคียงตัวอย่าง 10",
+       "name": "Butter-Grilled Shrimp",
+       "th": "กุ้งย่างเนย",
        "price": 180
       },
       {
-       "name": "Sample Side Dish 11",
-       "th": "อาหารจานเคียงตัวอย่าง 11",
+       "name": "Fish & Chips",
+       "th": "ฟิชแอนด์ชิปส์",
+       "price": 180
+      },
+      {
+       "name": "Fish & Chips (Sea Bass)",
+       "th": "ฟิชแอนด์ชิปส์ปลากะพง",
+       "price": 220
+      },
+      {
+       "name": "Baked Spinach Cheese & Bacon",
+       "th": "ผักโขมอบชีส",
+       "price": 135
+      },
+      {
+       "name": "Roasted Meat Spicy Salad",
+       "th": "ยำเนื้อย่าง",
+       "price": 180
+      },
+      {
+       "name": "Grilled Picanha Beef (150g)",
+       "th": "เนื้อพิคานย่าย่างกระทะ",
+       "price": 270
+      },
+      {
+       "name": "Fettuccine Rosé Sauce -Sausage",
+       "th": "เฟตตูชินีซอสโรเซ่และไส้กรอก",
        "price": 190
       },
       {
-       "name": "Sample Side Dish 12",
-       "th": "อาหารจานเคียงตัวอย่าง 12",
-       "price": 200
+       "name": "Fettuccine Truffle Sauce -Ham",
+       "th": "เฟตตูชินีซอสทรัฟเฟิลและแฮม",
+       "price": 190
+      },
+      {
+       "name": "Pizza Fritta with Ham (Traditional Neapolitan fried pizza)",
+       "th": "พิซซ่าทอด",
+       "price": 320
       }
      ]
     }
@@ -127,24 +126,24 @@
     {
      "items": [
       {
-       "name": "Sample Main 1",
-       "th": "อาหารจานหลักตัวอย่าง 1",
+       "name": "Mixed Grilled Sausages (Pork &Chicken)",
+       "th": "ไส้กรอกรวมย่าง (หมู&ไก่)",
+       "price": 300
+      },
+      {
+       "name": "Grilled Sea Bass Steak",
+       "th": "สเต็กปลากะพง",
        "price": 250
       },
       {
-       "name": "Sample Main 2",
-       "th": "อาหารจานหลักตัวอย่าง 2",
+       "name": "Picanha Beef Steak (150g)",
+       "th": "สเต็กเนื้อพิคานย่า",
+       "price": 350
+      },
+      {
+       "name": "Grilled Salmon (120-140g)",
+       "th": "แซลมอนย่างเกลือ",
        "price": 270
-      },
-      {
-       "name": "Sample Main 3",
-       "th": "อาหารจานหลักตัวอย่าง 3",
-       "price": 290
-      },
-      {
-       "name": "Sample Main 4",
-       "th": "อาหารจานหลักตัวอย่าง 4",
-       "price": 310
       }
      ]
     }
@@ -162,42 +161,42 @@
      ],
      "items": [
       {
-       "name": "Sample Lager 1 (320 ml)",
-       "th": "เบียร์ตัวอย่าง 1",
+       "name": "Singha Beer (320 ml)",
+       "th": "สิงห์ ขวด 320 มล.",
        "prices": [
         85,
         160
        ]
       },
       {
-       "name": "Sample Lager 2 (320 ml)",
-       "th": "เบียร์ตัวอย่าง 2",
-       "prices": [
-        120,
-        null
-       ]
-      },
-      {
-       "name": "Sample Lager 3 (320 ml)",
-       "th": "เบียร์ตัวอย่าง 3",
-       "prices": [
-        130,
-        null
-       ]
-      },
-      {
-       "name": "Sample Lager 4 (320 ml)",
-       "th": "เบียร์ตัวอย่าง 4",
+       "name": "Singha Beer (620 ml)",
+       "th": "สิงห์ ขวด 620 มล.",
        "prices": [
         140,
         null
        ]
       },
       {
-       "name": "Sample Lager 5 (320 ml)",
-       "th": "เบียร์ตัวอย่าง 5",
+       "name": "Federbrau (320 ml)",
+       "th": "เฟเดอร์บรอย ขวด 320 มล.",
        "prices": [
-        150,
+        100,
+        null
+       ]
+      },
+      {
+       "name": "Phuket Island Beer (320 ml)",
+       "th": "ภูเก็ตเบียร์ ขวด 320 มล.",
+       "prices": [
+        100,
+        null
+       ]
+      },
+      {
+       "name": "Pattaya Beach Beer (320 ml)",
+       "th": "พัทยาเบียร์ ขวด 320 มล.",
+       "prices": [
+        100,
         null
        ]
       }
@@ -207,44 +206,44 @@
      "title": "Imported Lagers",
      "items": [
       {
-       "name": "Sample Import 1 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 1",
-       "price": 110
+       "name": "Budweiser (330 ml)",
+       "th": "บัดไวเซอร์ ขวด 330 มล.",
+       "price": 100
       },
       {
-       "name": "Sample Import 2 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 2",
-       "price": 120
-      },
-      {
-       "name": "Sample Import 3 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 3",
-       "price": 130
-      },
-      {
-       "name": "Sample Import 4 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 4",
-       "price": 140
-      },
-      {
-       "name": "Sample Import 5 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 5",
-       "price": 150
-      },
-      {
-       "name": "Sample Import 6 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 6",
+       "name": "Budweiser Magnum (500 ml)",
+       "th": "บัดไวเซอร์แม็กนั่ม กระป๋อง 500 มล.",
        "price": 160
       },
       {
-       "name": "Sample Import 7 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 7",
-       "price": 170
+       "name": "Asahi Super DRY (330 ml)",
+       "th": "อาซาฮี ซุปเปอร์ดราย ขวด 330 มล.",
+       "price": 130
       },
       {
-       "name": "Sample Import 8 (330 ml)",
-       "th": "เบียร์นำเข้าตัวอย่าง 8",
-       "price": 180
+       "name": "Kirin Ichiban (330 ml)",
+       "th": "คิริน อิชิบัน ขวด 330 มล.",
+       "price": 140
+      },
+      {
+       "name": "Stella Artois (310 ml)",
+       "th": "สเตลล่า อาทัวร์ ขวด 310 มล.",
+       "price": 140
+      },
+      {
+       "name": "Corona Extra (330 ml)",
+       "th": "โคโรน่า เอ็กซ์ตร้า ขวด 330 มล.",
+       "price": 160
+      },
+      {
+       "name": "Sapporo Beer (330 ml)",
+       "th": "ซัปโปโรเบียร์ 330 มล.",
+       "price": 160
+      },
+      {
+       "name": "Sapporo Beer Can (330 ml)",
+       "th": "ซัปโปโรเบียร์ กระป๋อง 330 มล.",
+       "price": 170
       }
      ]
     },
@@ -252,54 +251,54 @@
      "title": "Craft / Specialty / Wheat",
      "items": [
       {
-       "name": "Sample Craft 1 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 1",
-       "price": 160
-      },
-      {
-       "name": "Sample Craft 2 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 2",
+       "name": "Snowy IPA (490 ml)",
+       "th": "สโนวี่ ไอพีเอ กระป๋อง 490 มล.",
        "price": 170
       },
       {
-       "name": "Sample Craft 3 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 3",
+       "name": "Beerlao IPA (330 ml)",
+       "th": "เบียร์ลาว 330 มล.",
+       "price": 160
+      },
+      {
+       "name": "VEDETT Extra White / Rose' (330 ml)",
+       "th": "เวเด็ต เอ็กซ์ตร้า ทุกรส 330 มล.",
        "price": 180
       },
       {
-       "name": "Sample Craft 4 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 4",
+       "name": "MAHOU IPA (330 ml)",
+       "th": "มาฮู IPA 330 มล.",
        "price": 190
       },
       {
-       "name": "Sample Craft 5 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 5",
-       "price": 200
-      },
-      {
-       "name": "Sample Craft 6 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 6",
-       "price": 210
-      },
-      {
-       "name": "Sample Craft 7 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 7",
+       "name": "Brooklyn IPA (330 ml)",
+       "th": "บรูคลิน ไอพีเอ ขวด 330 มล.",
        "price": 220
       },
       {
-       "name": "Sample Craft 8 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 8",
-       "price": 230
+       "name": "Tawandang IPA (320 ml)",
+       "th": "ตะวันแดง ไอพีเอ ขวด 320 มล.",
+       "price": 100
       },
       {
-       "name": "Sample Craft 9 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 9",
-       "price": 240
+       "name": "Hoegaarden (500 ml) all flavours",
+       "th": "โฮการ์เด้น กระป๋อง 500 มล. ทุกรส",
+       "price": 190
       },
       {
-       "name": "Sample Craft 10 (330 ml)",
-       "th": "คราฟต์เบียร์ตัวอย่าง 10",
+       "name": "Franziskaner Naturtrüb / Dunkle (500 ml)",
+       "th": "ฟรานซิสคานเนอร์ 500 มล.",
        "price": 250
+      },
+      {
+       "name": "Paulaner Weissbier (500 ml)",
+       "th": "พอลลาเนอร์ ขวด 500 มล.",
+       "price": 320
+      },
+      {
+       "name": "BROTHERS Cider (500 ml) Alc 4%",
+       "th": "บราเดอร์ไซเดอร์ ขวด 500 มล.",
+       "price": 320
       }
      ]
     }
@@ -313,12 +312,12 @@
      "title": "By the Glass",
      "items": [
       {
-       "name": "Sample Wine Glass 1 (187 ml)",
+       "name": "Angove Long Row - Cabernet Sauvignon (187 ml)",
        "price": 250
       },
       {
-       "name": "Sample Wine Glass 2 (187 ml)",
-       "price": 300
+       "name": "Riunite - Lambrusco (187 ml)",
+       "price": 320
       }
      ]
     },
@@ -326,8 +325,8 @@
      "title": "Small Bottle",
      "items": [
       {
-       "name": "Sample Small Bottle (375 ml)",
-       "price": 500
+       "name": "Jacob's Creek - Shiraz Cabernet (375 ml)",
+       "price": 580
       }
      ]
     },
@@ -335,48 +334,48 @@
      "title": "By the Bottle",
      "items": [
       {
-       "name": "Sample Wine 1 (750 ml)",
+       "name": "Jacob's Creek Classic - Cabernet Sauvignon / Merlot / Shiraz (750 ml)",
        "price": 850
       },
       {
-       "name": "Sample Wine 2 (750 ml)",
+       "name": "Yellow Tail - Cabernet Sauvignon / Merlot / Shiraz (750 ml)",
        "price": 900
       },
       {
-       "name": "Sample Wine 3 (750 ml)",
+       "name": "Piccini Pinocchio (750 ml)",
        "price": 950
       },
       {
-       "name": "Sample Wine 4 (750 ml)",
-       "price": 1000
-      },
-      {
-       "name": "Sample Wine 5 (750 ml)",
-       "price": 1050
-      },
-      {
-       "name": "Sample Wine 6 (750 ml)",
-       "price": 1100
-      },
-      {
-       "name": "Sample Wine 7 (750 ml)",
-       "price": 1150
-      },
-      {
-       "name": "Sample Wine 8 (750 ml)",
+       "name": "Cranswick Estate - Cabernet Sauvignon",
        "price": 1200
       },
       {
-       "name": "Sample Wine 9 (750 ml)",
-       "price": 1250
+       "name": "Aubert & Mathieu Marie Antoinette Corbières",
+       "price": 1400
       },
       {
-       "name": "Sample Wine 10 (750 ml)",
-       "price": 1300
+       "name": "Robert Mondavi Private Selection Cabernet Sauvignon / Merlot",
+       "price": 1500
       },
       {
-       "name": "Sample Wine 11 (750 ml)",
-       "price": 1350
+       "name": "Jacob's Creek Classic - Chardonnay (750 ml)",
+       "price": 850
+      },
+      {
+       "name": "Montes - Chardonnay (750 ml)",
+       "price": 1200
+      },
+      {
+       "name": "Montes - Merlot (750 ml)",
+       "price": 1200
+      },
+      {
+       "name": "Two Oceans - Cabernet Sauvignon Merlot (750 ml)",
+       "price": 850
+      },
+      {
+       "name": "Two Oceans - Sauvignon Blanc (750 ml)",
+       "price": 850
       }
      ]
     }
@@ -389,7 +388,7 @@
     {
      "items": [
       {
-       "name": "Sample Brandy 1",
+       "name": "Thai Brandy Regency",
        "price": 600
       }
      ]
@@ -407,17 +406,17 @@
      ],
      "items": [
       {
-       "name": "Sample Whisky 1",
+       "name": "Bowmore Scotch Whisky (15 Yrs)",
        "prices": [
-        "200 (45 ml)",
-        4000
+        "220 (45 ml)",
+        3500
        ]
       },
       {
-       "name": "Sample Whisky 2",
+       "name": "Talisker Scotch Whisky (10 Yrs)",
        "prices": [
-        "400 (45 ml)",
-        5000
+        "450 (45 ml)",
+        4500
        ]
       }
      ]
@@ -425,24 +424,24 @@
     {
      "items": [
       {
-       "name": "Sample Whisky 3 (350 ml)",
-       "price": 800
+       "name": "Jameson Irish Whisky 200ml",
+       "price": 550
       },
       {
-       "name": "Sample Whisky 4 (350 ml)",
-       "price": 900
+       "name": "Johnnie Walker Red Label Whisky 350ml",
+       "price": 650
       },
       {
-       "name": "Sample Whisky 5 (350 ml)",
-       "price": 1000
+       "name": "Johnnie Walker Black Label Whisky 350ml",
+       "price": 950
       },
       {
-       "name": "Sample Whisky 6 (350 ml)",
-       "price": 1100
+       "name": "Jack Daniel's Tennessee Whiskey 375ml",
+       "price": 950
       },
       {
-       "name": "Sample Whisky 7 (350 ml)",
-       "price": 1200
+       "name": "Jack Daniel's Honey 350ml",
+       "price": 1050
       }
      ]
     }
@@ -455,27 +454,27 @@
     {
      "items": [
       {
-       "name": "Sample Mixer 1",
-       "price": 25
+       "name": "Bundaberg Root Beer",
+       "price": 150
       },
       {
-       "name": "Sample Mixer 2",
+       "name": "Coke / Coke Zero",
        "price": 30
       },
       {
-       "name": "Sample Mixer 3",
+       "name": "Schweppes / Schweppes Zero",
        "price": 35
       },
       {
-       "name": "Sample Mixer 4",
-       "price": 40
+       "name": "Soda / Water",
+       "price": 25
       },
       {
-       "name": "Sample Ice Bucket (Small / Large)",
+       "name": "Ice Bucket (Small / Large)",
        "price": "30 / 50"
       },
       {
-       "name": "Sample Ice Glass",
+       "name": "Ice Glass",
        "price": 5
       }
      ]
@@ -490,11 +489,11 @@
      "title": "By the Glass",
      "items": [
       {
-       "name": "Sample Vodka 1",
+       "name": "Gilbey's",
        "price": 300
       },
       {
-       "name": "Sample Vodka 2",
+       "name": "Smirnoff No.21",
        "price": 300
       }
      ]
@@ -508,13 +507,13 @@
     {
      "items": [
       {
-       "name": "Sample Corkage (Bottle)",
-       "th": "ค่าเปิดขวดตัวอย่าง",
+       "name": "Wine (Bottle)",
+       "th": "ค่าเปิดไวน์",
        "price": 300
       },
       {
-       "name": "Sample Corkage (Flat / Round bottle)",
-       "th": "ค่าเปิดขวดตัวอย่าง",
+       "name": "Spirit / Whisky Flat bottle / Bottle",
+       "th": "ค่าเปิดขวด แบน/กลม",
        "price": "200-300"
       }
      ]
@@ -528,48 +527,48 @@
     {
      "items": [
       {
-       "name": "Sample Dessert 1",
-       "th": "ขนมตัวอย่าง 1",
-       "price": 60
-      },
-      {
-       "name": "Sample Dessert 2",
-       "th": "ขนมตัวอย่าง 2",
-       "price": 75
-      },
-      {
-       "name": "Sample Dessert 3",
-       "th": "ขนมตัวอย่าง 3",
-       "price": 90
-      },
-      {
-       "name": "Sample Dessert 4",
-       "th": "ขนมตัวอย่าง 4",
-       "price": 105
-      },
-      {
-       "name": "Sample Dessert 5",
-       "th": "ขนมตัวอย่าง 5",
-       "price": 120
-      },
-      {
-       "name": "Sample Dessert 6",
-       "th": "ขนมตัวอย่าง 6",
-       "price": 135
-      },
-      {
-       "name": "Sample Dessert 7",
-       "th": "ขนมตัวอย่าง 7",
+       "name": "Glenonchy's Burnt Cheesecake",
+       "th": "ชีสเค้กหน้าไหม้",
        "price": 150
       },
       {
-       "name": "Sample Croissant (Plain / Caramel / Chocolate)",
-       "th": "ครัวซองต์ตัวอย่าง",
+       "name": "Caramel Dark Chocolate Tart",
+       "th": "ทาร์ตชอคโกแลตคาราเมล",
+       "price": 150
+      },
+      {
+       "name": "Fruitcake",
+       "th": "ฟรุ๊ตเค้ก",
+       "price": 120
+      },
+      {
+       "name": "Double Dark Chocolate Cookies",
+       "th": "คุกกี้นิ่มดับเบิ้ลดาร์คชอคโกแลต",
+       "price": 85
+      },
+      {
+       "name": "Scone",
+       "th": "สโคน",
+       "price": 60
+      },
+      {
+       "name": "Biscoff Caramel Cheesecake",
+       "th": "ชีสเค้กบิสคอฟคาราเมล",
+       "price": 180
+      },
+      {
+       "name": "Croissant (Plain / Caramel / Chocolate)",
+       "th": "ครัวซองต์",
        "price": "100 / 115 / 120"
       },
       {
-       "name": "Sample Croffle (Plain / Caramel / Chocolate)",
-       "th": "ครอฟเฟิลตัวอย่าง",
+       "name": "Ham & Cheese Croissant",
+       "th": "ครัวซองต์แฮมชีส",
+       "price": 140
+      },
+      {
+       "name": "Croffle (Plain / Caramel / Chocolate)",
+       "th": "ครอฟเฟิล",
        "price": "50 / 60 / 70"
       }
      ]
@@ -584,24 +583,24 @@
      "title": "Pour me another",
      "items": [
       {
-       "name": "Sample Signature 1",
-       "desc": "Spirit | Mixer | Garnish",
-       "price": 270
+       "name": "The Old Pals",
+       "desc": "Special Green Fairy | Gin | Campari | Dry Vermouth",
+       "price": 350
       },
       {
-       "name": "Sample Signature 2",
-       "desc": "Spirit | Mixer | Garnish",
-       "price": 290
+       "name": "Red Shed",
+       "desc": "Gin | Homemade Strawberry Jam | Lime Juice | Sparkling water",
+       "price": 300
       },
       {
-       "name": "Sample Signature 3",
-       "desc": "Spirit | Mixer | Garnish",
-       "price": 310
+       "name": "Feel The South",
+       "desc": "Vodka | Manuka leaf | Honey | Salty",
+       "price": 300
       },
       {
-       "name": "Sample Signature 4",
-       "desc": "Spirit | Mixer | Garnish",
-       "price": 330
+       "name": "Mojito - Fresh Organic Mint",
+       "desc": "Rum | Fresh Mint | Lime Juice",
+       "price": 220
       }
      ]
     },
@@ -609,89 +608,89 @@
      "title": "Classic Cocktail",
      "items": [
       {
-       "name": "Sample Classic 1",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 230
-      },
-      {
-       "name": "Sample Classic 2",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 240
-      },
-      {
-       "name": "Sample Classic 3",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 250
-      },
-      {
-       "name": "Sample Classic 4",
-       "desc": "Spirit | Juice | Mixer",
+       "name": "Daiquiri",
+       "desc": "Rum | Lime Juice",
        "price": 220
       },
       {
-       "name": "Sample Classic 5",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 230
-      },
-      {
-       "name": "Sample Classic 6",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 240
-      },
-      {
-       "name": "Sample Classic 7",
-       "desc": "Spirit | Juice | Mixer",
+       "name": "Cosmopolitan",
+       "desc": "Vodka | Orange & Lime Juice | Mixed-Berry",
        "price": 250
       },
       {
-       "name": "Sample Classic 8",
-       "desc": "Spirit | Juice | Mixer",
+       "name": "Screwdriver",
+       "desc": "Vodka | Orange Juice | Lime juice",
        "price": 220
       },
       {
-       "name": "Sample Classic 9",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 230
+       "name": "Cuba Libre",
+       "desc": "Rum | Lime Juice | Coke",
+       "price": 220
       },
       {
-       "name": "Sample Classic 10",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 240
+       "name": "Bee's Knees",
+       "desc": "Gin | Lime Juice | Honey",
+       "price": 220
       },
       {
-       "name": "Sample Classic 11",
-       "desc": "Spirit | Juice | Mixer",
+       "name": "Old-Fashioned",
+       "desc": "Whisky/Bourbon | Angostura",
        "price": 250
       },
       {
-       "name": "Sample Classic 12",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 220
-      },
-      {
-       "name": "Sample Classic 13",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 230
-      },
-      {
-       "name": "Sample Classic 14",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 240
-      },
-      {
-       "name": "Sample Classic 15",
-       "desc": "Spirit | Juice | Mixer",
+       "name": "Whisky Sour",
+       "desc": "Whisky | Lemon Juice | Egg White",
        "price": 250
       },
       {
-       "name": "Sample Classic 16",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 220
+       "name": "Margarita",
+       "desc": "Tequila | Triple Sec | Lime Juice",
+       "price": 250
       },
       {
-       "name": "Sample Classic 17",
-       "desc": "Spirit | Juice | Mixer",
-       "price": 230
+       "name": "Long Island",
+       "desc": "Vodka | Gin | Rum | Tequila | Triple Sec | Lemon Juice | Coke",
+       "price": 250
+      },
+      {
+       "name": "Americano",
+       "desc": "Campari | Sweet Red Vermouth | Sparkling water",
+       "price": 250
+      },
+      {
+       "name": "Pink Lady",
+       "desc": "Gin | Triple Sec | Lime Juice | Grenadine | Egg White",
+       "price": 250
+      },
+      {
+       "name": "Negroni",
+       "desc": "Gin | Campari | Sweet Vermouth",
+       "price": 300
+      },
+      {
+       "name": "Sky Kamikaze",
+       "desc": "Vodka | Blue Curacao | Triple Sec | Lime Juice",
+       "price": 250
+      },
+      {
+       "name": "Espresso Martini",
+       "desc": "Vodka | Kahlúa | Espresso shot",
+       "price": 290
+      },
+      {
+       "name": "Death in the afternoon",
+       "desc": "Absinthe | Champagne",
+       "price": 320
+      },
+      {
+       "name": "Green Beast",
+       "desc": "Absinthe | Lime Juice | Chilled water | Cucumber slices",
+       "price": 350
+      },
+      {
+       "name": "Absinthe Traditional",
+       "desc": "Absinthe | Sugar cube | Chilled water",
+       "price": 390
       }
      ]
     }
