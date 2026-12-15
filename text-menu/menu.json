@@ -141,15 +141,18 @@
     {
      "items": [
       {
-       "name": "จีบกุ้ง",
+       "name": "Shrimp Shumai",
+       "th": "จีบกุ้ง",
        "price": 65
       },
       {
-       "name": "จีบหมู",
+       "name": "Pork Shumai",
+       "th": "จีบหมู",
        "price": 55
       },
       {
-       "name": "สาหร่ายห่อกุ้ง",
+       "name": "Seaweed Shrimp Roll",
+       "th": "สาหร่ายห่อกุ้ง",
        "price": 65
       }
      ]
