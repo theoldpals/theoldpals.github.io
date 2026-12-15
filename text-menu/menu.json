@@ -5,6 +5,26 @@
  "footer": "No Service Charge • VAT Included • Credit Card Free of charge",
  "sections": [
   {
+   "id": "offers",
+   "title": "Special offers",
+   "groups": [
+    {
+     "items": [
+      {
+       "name": "2 glasses of Regency, any mixer (45 ml. x 2 glasses)",
+       "price": 240,
+       "th": "รีเจนซี่ 2 แก้ว พร้อมมิกเซอร์ (45 มล. x 2 แก้ว)"
+      },
+      {
+       "name": "2x Singha Large",
+       "price": 250,
+       "th": "สิงห์ ขวดใหญ่ 2 ขวด"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "bites",
    "title": "Bites",
    "groups": [
@@ -154,26 +174,6 @@
        "name": "Seaweed Shrimp Roll",
        "th": "สาหร่ายห่อกุ้ง",
        "price": 65
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "offers",
-   "title": "Special offers",
-   "groups": [
-    {
-     "items": [
-      {
-       "name": "2 glasses of Regency, any mixer (45 ml. x 2 glasses)",
-       "price": 240,
-       "th": "รีเจนซี่ 2 แก้ว พร้อมมิกเซอร์ (45 มล. x 2 แก้ว)"
-      },
-      {
-       "name": "2x Singha Large",
-       "price": 250,
-       "th": "สิงห์ ขวดใหญ่ 2 ขวด"
       }
      ]
     }
@@ -339,6 +339,7 @@
    "title": "Wine",
    "groups": [
     {
+     "title": "Red wine",
      "items": [
       {
        "name": "Riunite Lambrusco (187 ml)",
@@ -356,19 +357,9 @@
        "th": "เจคอบส์ ครีก คลาสสิก คาเบอร์เนต์ โซวีญง 750 มล."
       },
       {
-       "name": "JACOB'S CREEK Classic - Chardonnay 750ml.",
-       "price": 850,
-       "th": "เจคอบส์ ครีก คลาสสิก ชาร์ดอนเนย์ 750 มล."
-      },
-      {
        "name": "Two Oceans Cabernet Sauvignon Merlot",
        "price": 850,
        "th": "ทู โอเชียนส์ คาเบอร์เนต์ โซวีญง เมอร์โล"
-      },
-      {
-       "name": "Two Oceans Sauvignon Blanc",
-       "price": 850,
-       "th": "ทู โอเชียนส์ โซวีญง บลอง"
       },
       {
        "name": "Yellow Tail Cabernet Sauvignon",
@@ -379,11 +370,6 @@
        "name": "Piccini Pinocchio 750ml 13%",
        "price": 950,
        "th": "ปิคชินี่ ปิน็อกคิโอ 750 มล."
-      },
-      {
-       "name": "MONTES Chardonnay",
-       "price": 1200,
-       "th": "มอนเตส ชาร์ดอนเนย์"
       },
       {
        "name": "MONTES Merlot",
@@ -404,6 +390,26 @@
        "name": "Robert Mondavi Private Selection Cabernet Sauvignon Aged in Bourbon Barrels",
        "price": 1750,
        "th": "โรเบิร์ต มอนดาวี คาเบอร์เนต์ โซวีญง บ่มในถังเบอร์เบิน"
+      }
+     ]
+    },
+    {
+     "title": "White wine",
+     "items": [
+      {
+       "name": "JACOB'S CREEK Classic - Chardonnay 750ml.",
+       "price": 850,
+       "th": "เจคอบส์ ครีก คลาสสิก ชาร์ดอนเนย์ 750 มล."
+      },
+      {
+       "name": "Two Oceans Sauvignon Blanc",
+       "price": 850,
+       "th": "ทู โอเชียนส์ โซวีญง บลอง"
+      },
+      {
+       "name": "MONTES Chardonnay",
+       "price": 1200,
+       "th": "มอนเตส ชาร์ดอนเนย์"
       }
      ]
     }
