@@ -6,7 +6,7 @@
 <title>The Old Pals — Menu</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#141414">
-<!-- Text menu (QR target https://theoldpals.github.io/text-menu/). No other page links here on purpose.
+<!-- Text menu = the site's Menu tab (and the printed QR target https://theoldpals.github.io/text-menu/).
      All names and prices live in text-menu/menu.json. Keep both file names
      unchanged so the printed QR keeps working. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,12 +40,23 @@ h3{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 .state{text-align:center;color:var(--muted);padding:40px 0}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 16px 30px;border-top:1px solid var(--line);max-width:760px;margin:0 auto}
 footer .vat{font-style:italic}
+nav{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+nav a{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px}
+nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 </style>
 </head>
 <body>
 <header>
   <div class="wordmark">The Old Pals</div>
   <p class="tag">Pour me another</p>
+  <nav>
+    <a href="./" aria-current="page">Menu</a>
+    <a href="../promotion.html" hidden>Promotions</a>
+    <a href="../cocktail.html">Cocktails</a>
+    <a href="../beer.html">Beer</a>
+    <a href="../wine.html">Wine</a>
+    <a href="../dessert.html">Dessert</a>
+  </nav>
   <div class="banner" id="banner" hidden></div>
 </header>
 <main id="menu"><div class="state">Loading…</div></main>
@@ -102,5 +113,6 @@ footer .vat{font-style:italic}
     .catch(function(){ document.getElementById('menu').innerHTML='<div class="state">Menu could not load. Please ask our staff.</div>'; });
 })();
 </script>
+<script src="../nav.js?v=2"></script>
 </body>
 </html>
