@@ -167,11 +167,13 @@
      "items": [
       {
        "name": "2 glasses of Regency, any mixer (45 ml. x 2 glasses)",
-       "price": 240
+       "price": 240,
+       "th": "รีเจนซี่ 2 แก้ว พร้อมมิกเซอร์ (45 มล. x 2 แก้ว)"
       },
       {
        "name": "2x Singha Large",
-       "price": 250
+       "price": 250,
+       "th": "สิงห์ ขวดใหญ่ 2 ขวด"
       }
      ]
     }
@@ -215,7 +217,8 @@
       },
       {
        "name": "Heineken Small Bottle 325 ml.",
-       "price": 100
+       "price": 100,
+       "th": "ไฮเนเก้น ขวด 325 มล."
       },
       {
        "name": "Asahi Super DRY Bottle (330 ml)",
@@ -234,7 +237,8 @@
       },
       {
        "name": "Tsingtao 330 ml.",
-       "price": 140
+       "price": 140,
+       "th": "ชิงเต่า ขวด 330 มล."
       },
       {
        "name": "Budweiser Magnum 500 ml.",
@@ -253,7 +257,8 @@
       },
       {
        "name": "Knott hard iced tea",
-       "price": 160
+       "price": 160,
+       "th": "น็อต ฮาร์ดไอซ์ที"
       },
       {
        "name": "Sapporo beer (can) 330 ml.",
@@ -307,11 +312,13 @@
       },
       {
        "name": "Paulaner Münchner Hell",
-       "price": 320
+       "price": 320,
+       "th": "พอลลาเนอร์ มึนช์เนอร์ เฮลล์"
       },
       {
        "name": "Paulaner Oktoberfest Bier",
-       "price": 320
+       "price": 320,
+       "th": "พอลลาเนอร์ อ็อกโทเบอร์เฟสต์"
       },
       {
        "name": "BROTHERS Cider Raspberry & Lime 0.5 L Alc4%",
@@ -340,51 +347,63 @@
       },
       {
        "name": "Jacobs Creek - Shiraz Cabernet 375ml.",
-       "price": 580
+       "price": 580,
+       "th": "เจคอบส์ ครีก ชีราซ คาเบอร์เนต์ 375 มล."
       },
       {
        "name": "JACOB'S CREEK Classic - Cabernet Sauvignon 750 ml.",
-       "price": 850
+       "price": 850,
+       "th": "เจคอบส์ ครีก คลาสสิก คาเบอร์เนต์ โซวีญง 750 มล."
       },
       {
        "name": "JACOB'S CREEK Classic - Chardonnay 750ml.",
-       "price": 850
+       "price": 850,
+       "th": "เจคอบส์ ครีก คลาสสิก ชาร์ดอนเนย์ 750 มล."
       },
       {
        "name": "Two Oceans Cabernet Sauvignon Merlot",
-       "price": 850
+       "price": 850,
+       "th": "ทู โอเชียนส์ คาเบอร์เนต์ โซวีญง เมอร์โล"
       },
       {
        "name": "Two Oceans Sauvignon Blanc",
-       "price": 850
+       "price": 850,
+       "th": "ทู โอเชียนส์ โซวีญง บลอง"
       },
       {
        "name": "Yellow Tail Cabernet Sauvignon",
-       "price": 900
+       "price": 900,
+       "th": "เยลโลว์เทล คาเบอร์เนต์ โซวีญง"
       },
       {
        "name": "Piccini Pinocchio 750ml 13%",
-       "price": 950
+       "price": 950,
+       "th": "ปิคชินี่ ปิน็อกคิโอ 750 มล."
       },
       {
        "name": "MONTES Chardonnay",
-       "price": 1200
+       "price": 1200,
+       "th": "มอนเตส ชาร์ดอนเนย์"
       },
       {
        "name": "MONTES Merlot",
-       "price": 1200
+       "price": 1200,
+       "th": "มอนเตส เมอร์โล"
       },
       {
        "name": "Robert Mondavi Vint Cabernet Sauvignon",
-       "price": 1500
+       "price": 1500,
+       "th": "โรเบิร์ต มอนดาวี คาเบอร์เนต์ โซวีญง"
       },
       {
        "name": "Robert Mondavi Vint Merlot",
-       "price": 1500
+       "price": 1500,
+       "th": "โรเบิร์ต มอนดาวี เมอร์โล"
       },
       {
        "name": "Robert Mondavi Private Selection Cabernet Sauvignon Aged in Bourbon Barrels",
-       "price": 1750
+       "price": 1750,
+       "th": "โรเบิร์ต มอนดาวี คาเบอร์เนต์ โซวีญง บ่มในถังเบอร์เบิน"
       }
      ]
     }
@@ -398,31 +417,38 @@
      "items": [
       {
        "name": "Smirnoff Kyoho Grape",
-       "price": 190
+       "price": 190,
+       "th": "สเมอร์นอฟ องุ่นเคียวโฮ"
       },
       {
        "name": "Jameson Irish Whiskey 200ml",
-       "price": 550
+       "price": 550,
+       "th": "เจมสัน ไอริชวิสกี้ 200 มล."
       },
       {
        "name": "Thai Brandy Regency (Flat bottle, 350 ml.)",
-       "price": 600
+       "price": 600,
+       "th": "บรั่นดีรีเจนซี่ ขวดแบน 350 มล."
       },
       {
        "name": "Johnnie Walker Red Label Whisky 35cl.",
-       "price": 650
+       "price": 650,
+       "th": "จอห์นนี่ วอล์กเกอร์ เรดเลเบล 350 มล."
       },
       {
        "name": "Johnnie Walker Black Label 350ml.",
-       "price": 950
+       "price": 950,
+       "th": "จอห์นนี่ วอล์กเกอร์ แบล็คเลเบล 350 มล."
       },
       {
        "name": "Jack Daniel's Tennessee Whiskey 37.5cl",
-       "price": 950
+       "price": 950,
+       "th": "แจ็ค แดเนียลส์ 375 มล."
       },
       {
        "name": "Jack Daniel's Honey",
-       "price": 1050
+       "price": 1050,
+       "th": "แจ็ค แดเนียลส์ ฮันนี่"
       }
      ]
     }
@@ -502,43 +528,53 @@
      "items": [
       {
        "name": "Coke",
-       "price": 30
+       "price": 30,
+       "th": "โค้ก"
       },
       {
        "name": "Coke Zero",
-       "price": 30
+       "price": 30,
+       "th": "โค้ก ซีโร่"
       },
       {
        "name": "Schweppes",
-       "price": 35
+       "price": 35,
+       "th": "ชเวปส์"
       },
       {
        "name": "Schweppes Manow Soda Zero",
-       "price": 35
+       "price": 35,
+       "th": "ชเวปส์ มะนาวโซดา ซีโร่"
       },
       {
        "name": "Soda",
-       "price": 25
+       "price": 25,
+       "th": "โซดา"
       },
       {
        "name": "Water",
-       "price": 25
+       "price": 25,
+       "th": "น้ำเปล่า"
       },
       {
        "name": "Bundaberg Root Beer",
-       "price": 150
+       "price": 150,
+       "th": "บันดาเบิร์ก รูทเบียร์"
       },
       {
        "name": "Ice Bucket",
-       "price": 30
+       "price": 30,
+       "th": "ถังน้ำแข็ง"
       },
       {
        "name": "Ice Bucket (Large)",
-       "price": 50
+       "price": 50,
+       "th": "ถังน้ำแข็ง (ใหญ่)"
       },
       {
        "name": "Ice glass",
-       "price": 5
+       "price": 5,
+       "th": "แก้วน้ำแข็ง"
       }
      ]
     }
@@ -577,7 +613,8 @@
      "items": [
       {
        "name": "Hot-Cappuccino",
-       "price": 90
+       "price": 90,
+       "th": "คาปูชิโน่ ร้อน"
       }
      ]
     }
