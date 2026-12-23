@@ -21,6 +21,52 @@
        "th": "สิงห์ ขวดใหญ่ 2 ขวด"
       }
      ]
+    },
+    {
+     "title": "Chill pairings",
+     "items": [
+      {
+       "name": "Picanha Beef Steak + Small Red Wine",
+       "price": 550,
+       "th": "สเต็กเนื้อพิคานย่า + ไวน์แดงขวดเล็ก",
+       "desc": "Usual price 600"
+      },
+      {
+       "name": "Mixed Grilled Sausages + Franziskaner Dunkel",
+       "price": 500,
+       "th": "ไส้กรอกรวมย่าง + ฟรานซิสคานเนอร์ ดุงเกิล",
+       "desc": "Usual price 550"
+      },
+      {
+       "name": "Baked Spinach Cheese & Bacon + Brothers Cider",
+       "price": 420,
+       "th": "ผักโขมอบชีส + บราเดอร์ไซเดอร์",
+       "desc": "Usual price 455"
+      },
+      {
+       "name": "Caramel Dark Chocolate Tart + Bowmore 15 Yrs",
+       "price": 330,
+       "th": "ทาร์ตชอคโกแลตคาราเมล + โบว์มอร์ 15 ปี (45 มล.)",
+       "desc": "Usual price 370"
+      }
+     ]
+    },
+    {
+     "title": "Food sets",
+     "items": [
+      {
+       "name": "Fried Chicken Cartilage + Fried Chicken Wings + 2 Singha Large",
+       "price": 450,
+       "th": "เอ็นข้อไก่ทอด + ปีกไก่เจ้าคุณปู่ + สิงห์ ขวดใหญ่ 2 ขวด",
+       "desc": "Usual price 550"
+      },
+      {
+       "name": "Mixed Grilled Sausages + BBQ Chicken Wings + Onion Ring",
+       "price": 460,
+       "th": "ไส้กรอกรวมย่าง + ปีกไก่บาร์บีคิว + หอมทอด",
+       "desc": "Usual price 570"
+      }
+     ]
     }
    ]
   },
