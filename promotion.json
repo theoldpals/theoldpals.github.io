@@ -23,13 +23,9 @@
       "hidden": false
     },
     {
-      "id": "pairing",
-      "name": "Chill Pairings",
-      "hidden": false
-    },
-    {
-      "id": "foodset",
-      "name": "Food Sets",
+      "id": "xmas",
+      "name": "X-mas Greeting Set",
+      "season": "Christmas",
       "hidden": false
     }
   ],
@@ -174,7 +170,7 @@
     {
       "name": "Steak Lover",
       "sub": "Picanha Beef Steak + Small Red Wine",
-      "section": "pairing",
+      "section": "xmas",
       "order": 1,
       "price": 550,
       "was": 600,
@@ -186,7 +182,7 @@
     {
       "name": "German Style",
       "sub": "Mixed Grilled Sausages + Franziskaner Dunkel",
-      "section": "pairing",
+      "section": "xmas",
       "order": 2,
       "price": 500,
       "was": 550,
@@ -198,7 +194,7 @@
     {
       "name": "Girls' Chill Out",
       "sub": "Baked Spinach Cheese & Bacon + Brothers Cider",
-      "section": "pairing",
+      "section": "xmas",
       "order": 3,
       "price": 420,
       "was": 455,
@@ -210,7 +206,7 @@
     {
       "name": "Opposites Attract",
       "sub": "Caramel Dark Chocolate Tart + Bowmore 15 Yrs",
-      "section": "pairing",
+      "section": "xmas",
       "order": 4,
       "price": 330,
       "was": 370,
@@ -221,8 +217,8 @@
     },
     {
       "name": "Fried Chicken Cartilage + Fried Chicken Wings + 2 Singha Large",
-      "section": "foodset",
-      "order": 1,
+      "section": "xmas",
+      "order": 5,
       "price": 450,
       "was": 550,
       "unit": "Set",
@@ -232,8 +228,8 @@
     },
     {
       "name": "Mixed Grilled Sausages + BBQ Chicken Wings + Onion Ring",
-      "section": "foodset",
-      "order": 2,
+      "section": "xmas",
+      "order": 6,
       "price": 460,
       "was": 570,
       "unit": "Set",
