@@ -172,7 +172,8 @@
       "description": "Two 620 ml bottles. Thailand's classic pale lager, 5% ABV. By Boon Rawd Brewery."
     },
     {
-      "name": "Picanha Beef Steak + Small Red Wine",
+      "name": "Steak Lover",
+      "sub": "Picanha Beef Steak + Small Red Wine",
       "section": "pairing",
       "order": 1,
       "price": 550,
@@ -183,7 +184,8 @@
       "description": "Picanha beef steak (150 g) with a small bottle of Angove Long Row Cabernet Sauvignon (187 ml)."
     },
     {
-      "name": "Mixed Grilled Sausages + Franziskaner Dunkel",
+      "name": "German Style",
+      "sub": "Mixed Grilled Sausages + Franziskaner Dunkel",
       "section": "pairing",
       "order": 2,
       "price": 500,
@@ -194,7 +196,8 @@
       "description": "Mixed grilled sausages, pork and chicken (5 pcs), with a bottle of Franziskaner Dunkel (500 ml)."
     },
     {
-      "name": "Baked Spinach Cheese & Bacon + Brothers Cider",
+      "name": "Girls' Chill Out",
+      "sub": "Baked Spinach Cheese & Bacon + Brothers Cider",
       "section": "pairing",
       "order": 3,
       "price": 420,
@@ -205,7 +208,8 @@
       "description": "Baked spinach with cheese and bacon, with a bottle of Brothers Cider (500 ml), any flavour."
     },
     {
-      "name": "Caramel Dark Chocolate Tart + Bowmore 15 Yrs",
+      "name": "Opposites Attract",
+      "sub": "Caramel Dark Chocolate Tart + Bowmore 15 Yrs",
       "section": "pairing",
       "order": 4,
       "price": 330,

@@ -26,28 +26,28 @@
      "title": "Chill pairings",
      "items": [
       {
-       "name": "Picanha Beef Steak + Small Red Wine",
+       "name": "Steak Lover",
        "price": 550,
        "th": "สเต็กเนื้อพิคานย่า + ไวน์แดงขวดเล็ก",
-       "desc": "Usual price 600"
+       "desc": "Picanha Beef Steak + Small Red Wine · Usual price 600"
       },
       {
-       "name": "Mixed Grilled Sausages + Franziskaner Dunkel",
+       "name": "German Style",
        "price": 500,
-       "th": "ไส้กรอกรวมย่าง + ฟรานซิสคานเนอร์ ดุงเกิล",
-       "desc": "Usual price 550"
+       "th": "โปรเยอรมันสไตล์: ไส้กรอกรวมย่าง + ฟรานซิสคานเนอร์ ดุงเกิล",
+       "desc": "Mixed Grilled Sausages + Franziskaner Dunkel · Usual price 550"
       },
       {
-       "name": "Baked Spinach Cheese & Bacon + Brothers Cider",
+       "name": "Girls' Chill Out",
        "price": 420,
-       "th": "ผักโขมอบชีส + บราเดอร์ไซเดอร์",
-       "desc": "Usual price 455"
+       "th": "โปรสาวๆ สายชิล: ผักโขมอบชีส + บราเดอร์ไซเดอร์",
+       "desc": "Baked Spinach Cheese & Bacon + Brothers Cider · Usual price 455"
       },
       {
-       "name": "Caramel Dark Chocolate Tart + Bowmore 15 Yrs",
+       "name": "Opposites Attract",
        "price": 330,
-       "th": "ทาร์ตชอคโกแลตคาราเมล + โบว์มอร์ 15 ปี (45 มล.)",
-       "desc": "Usual price 370"
+       "th": "โปรคู่คนละขั้ว: ทาร์ตชอคโกแลตคาราเมล + โบว์มอร์ 15 ปี (45 มล.)",
+       "desc": "Caramel Dark Chocolate Tart + Bowmore 15 Yrs · Usual price 370"
       }
      ]
     },
