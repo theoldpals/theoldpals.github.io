@@ -1,0 +1,10 @@
+{
+  "imageSeconds": 10,
+  "refreshMinutes": 5,
+  "reloadHours": 6,
+  "items": [
+    { "src": "media/slide1.jpg" },
+    { "src": "media/clip1.mp4" },
+    { "src": "media/slide2.jpg", "seconds": 15 }
+  ]
+}
