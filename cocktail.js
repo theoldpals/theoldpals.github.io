@@ -6,6 +6,7 @@
   // No code changes needed.
   //
   //   name         English name (big on the card)
+  //   sub          small line under the name, e.g. what is in a set (optional)
   //   section      id from "sections" — classic, spirits, mocktail
   //   order        1 = first in its section, then 2, 3 ...
   //   price        number, or text like "฿160–250"
@@ -81,7 +82,7 @@
         var full = it.poster ? posters + it.poster + bust : folder + it.image + bust;
         var btn = el('button', 'drink-btn');
         btn.type = 'button';
-        btn.setAttribute('aria-label', it.name + (price ? ', ' + price : '') + (it.new ? ', new' : ''));
+        btn.setAttribute('aria-label', it.name + (it.sub ? ', ' + it.sub : '') + (price ? ', ' + price : '') + (it.new ? ', new' : ''));
         var img = el('img');
         img.src = thumbs + it.image + bust;
         img.alt = it.name;
@@ -98,6 +99,7 @@
         if (it.non_alcoholic) btn.appendChild(el('span', 'zero', '0% ALC'));
         var info = el('span', 'info');
         info.appendChild(el('span', 'nm', it.name));
+        if (it.sub) info.appendChild(el('span', 'sub', it.sub));
         var pr = el('span', 'pr', price);
         if (it.was){ var w = el('s', 'was', priceText(it.was, currency)); pr.insertBefore(w, pr.firstChild); pr.insertBefore(document.createTextNode(' '), w.nextSibling); }
         info.appendChild(pr);

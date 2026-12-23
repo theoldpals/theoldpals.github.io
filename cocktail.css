@@ -23,6 +23,7 @@
 .drink-btn .info{padding:9px 10px 11px;display:flex;flex-direction:column;gap:2px;flex:1}
 .drink-btn .nm{font-size:15px;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:16px;line-height:1.2}
 .drink-btn .nm-th{font-size:12px;color:#c9b48c;min-height:15px}
+.drink-btn .sub{font-size:13px;line-height:1.35;color:#d9c7a4}
 .drink-btn .pr{margin-top:auto;padding-top:6px;font-size:18px;font-weight:600;color:var(--gold)}
 .drink-btn .star{top:8px;left:auto;right:8px;transform:none;font-size:16px;animation:none;
   background:rgba(0,0,0,.6);border-radius:4px;padding:3px 5px}

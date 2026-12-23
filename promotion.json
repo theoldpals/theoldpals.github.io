@@ -21,6 +21,16 @@
       "id": "double",
       "name": "Double Deals",
       "hidden": false
+    },
+    {
+      "id": "pairing",
+      "name": "Chill Pairings",
+      "hidden": false
+    },
+    {
+      "id": "foodset",
+      "name": "Food Sets",
+      "hidden": false
     }
   ],
   "items": [
@@ -160,6 +170,76 @@
       "new": false,
       "image": "singha-large-x2.jpg",
       "description": "Two 620 ml bottles. Thailand's classic pale lager, 5% ABV. By Boon Rawd Brewery."
+    },
+    {
+      "name": "Steak Lover",
+      "sub": "Picanha Beef Steak + Small Red Wine",
+      "section": "pairing",
+      "order": 1,
+      "price": 550,
+      "was": 600,
+      "unit": "Set",
+      "new": false,
+      "image": "steak-red-wine.jpg",
+      "description": "Picanha beef steak (150 g) with a small bottle of Angove Long Row Cabernet Sauvignon (187 ml)."
+    },
+    {
+      "name": "German Style",
+      "sub": "Mixed Grilled Sausages + Franziskaner Dunkel",
+      "section": "pairing",
+      "order": 2,
+      "price": 500,
+      "was": 550,
+      "unit": "Set",
+      "new": false,
+      "image": "sausage-dunkel.jpg",
+      "description": "Mixed grilled sausages, pork and chicken (5 pcs), with a bottle of Franziskaner Dunkel (500 ml)."
+    },
+    {
+      "name": "Girls' Chill Out",
+      "sub": "Baked Spinach Cheese & Bacon + Brothers Cider",
+      "section": "pairing",
+      "order": 3,
+      "price": 420,
+      "was": 455,
+      "unit": "Set",
+      "new": false,
+      "image": "spinach-brothers.jpg",
+      "description": "Baked spinach with cheese and bacon, with a bottle of Brothers Cider (500 ml), any flavour."
+    },
+    {
+      "name": "Opposites Attract",
+      "sub": "Caramel Dark Chocolate Tart + Bowmore 15 Yrs",
+      "section": "pairing",
+      "order": 4,
+      "price": 330,
+      "was": 370,
+      "unit": "Set",
+      "new": false,
+      "image": "tart-bowmore.jpg",
+      "description": "A slice of caramel dark chocolate tart with a glass of Bowmore 15 Years Scotch Whisky (45 ml)."
+    },
+    {
+      "name": "Fried Chicken Cartilage + Fried Chicken Wings + 2 Singha Large",
+      "section": "foodset",
+      "order": 1,
+      "price": 450,
+      "was": 550,
+      "unit": "Set",
+      "new": false,
+      "image": "cartilage-wings-singha.jpg",
+      "description": "Fried chicken cartilage, fried chicken wings with fish sauce (8 pcs) and two bottles of Singha Large (620 ml)."
+    },
+    {
+      "name": "Mixed Grilled Sausages + BBQ Chicken Wings + Onion Ring",
+      "section": "foodset",
+      "order": 2,
+      "price": 460,
+      "was": 570,
+      "unit": "Set",
+      "new": false,
+      "image": "sausage-bbqwings-onion.jpg",
+      "description": "Mixed grilled sausages, pork and chicken (5 pcs), BBQ chicken wings (5 pcs) and onion ring."
     }
   ],
   "emptyText": "No promotions right now. Please check back soon."
