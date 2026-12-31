@@ -187,6 +187,11 @@
        "price": 200
       },
       {
+       "name": "Grilled Sea Bass Steak",
+       "th": "สเต็กปลากะพง",
+       "price": 250
+      },
+      {
        "name": "Grilled Salmon steak",
        "th": "สเต็กปลาแซลม่อน",
        "price": 270
@@ -342,6 +347,11 @@
        "th": "โฮการ์เด้น กระป๋อง 500 มล."
       },
       {
+       "name": "Hoegaarden Witbier 500ml",
+       "th": "โฮการ์เด้น กระป๋อง 500 มล.",
+       "price": 190
+      },
+      {
        "name": "Franziskaner Naturtrüb 500ml",
        "price": 250,
        "th": "ฟรานซิสคานเนอร์ 500 มล."
@@ -355,6 +365,11 @@
        "name": "Paulaner Weissbier 500ml",
        "price": 320,
        "th": "พอลลาเนอร์ ขวด 500 มล."
+      },
+      {
+       "name": "Paulaner Weissbier Dunkel",
+       "th": "พอลลาเนอร์ ไวส์เบียร์ ดุงเกิล",
+       "price": 320
       },
       {
        "name": "Paulaner Münchner Hell",
@@ -421,6 +436,11 @@
        "name": "MONTES Merlot",
        "price": 1200,
        "th": "มอนเตส เมอร์โล"
+      },
+      {
+       "name": "Aubert & Mathieu Marie Antoinette Corbieres AOP",
+       "th": "โอแบร์ แอนด์ มาติเยอ มารี อองตัวเน็ต",
+       "price": 1400
       },
       {
        "name": "Robert Mondavi Vint Cabernet Sauvignon",
@@ -519,6 +539,10 @@
       {
        "name": "Regency On the rock (no mixer)",
        "price": 160
+      },
+      {
+       "name": "Mojito Rum",
+       "price": 220
       },
       {
        "name": "Daiquiri",
@@ -669,6 +693,36 @@
        "name": "Hot-Cappuccino",
        "price": 90,
        "th": "คาปูชิโน่ ร้อน"
+      },
+      {
+       "name": "Hot-Americano",
+       "th": "อเมริกาโน่ ร้อน",
+       "price": 85
+      },
+      {
+       "name": "Hot-Latte",
+       "th": "ลาเต้ ร้อน",
+       "price": 90
+      },
+      {
+       "name": "Cold-Americano Signature",
+       "th": "อเมริกาโน่ เย็น ซิกเนเจอร์",
+       "price": 95
+      },
+      {
+       "name": "Cold-Latte",
+       "th": "ลาเต้ เย็น",
+       "price": 90
+      },
+      {
+       "name": "Cold-Cappuccino",
+       "th": "คาปูชิโน่ เย็น",
+       "price": 90
+      },
+      {
+       "name": "Cold-Esyen",
+       "th": "เอสเย็น",
+       "price": 90
       }
      ]
     }
