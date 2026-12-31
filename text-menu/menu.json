@@ -27,6 +27,7 @@
      "items": [
       {
        "name": "Steak Lover",
+       "wedThu": false,
        "price": 550,
        "th": "สเต็กเนื้อพิคานย่า + ไวน์แดงขวดเล็ก",
        "desc": "Picanha Beef Steak + Small Red Wine · Usual price 600"
@@ -68,41 +69,49 @@
   {
    "id": "bites",
    "title": "Bites",
+   "wedThuOnly": true,
    "groups": [
     {
      "items": [
       {
        "name": "Back to 19's (Roasted mixed nuts)",
+       "wedThu": true,
        "price": 150,
        "th": "ถั่วรวมซิกเนเจอร์ 19's ชนิด"
       },
       {
        "name": "Back to Basic (Roasted Peanuts)",
+       "wedThu": true,
        "price": 90,
        "th": "ถั่วลิสงคั่ว"
       },
       {
        "name": "Greenday",
+       "wedThu": true,
        "price": 90,
        "th": "ถั่วแระญี่ปุ่นย่างไฟ"
       },
       {
        "name": "Chips",
+       "wedThu": true,
        "price": 90,
        "th": "มันฝรั่งทอด"
       },
       {
        "name": "Onion ring",
+       "wedThu": true,
        "price": 120,
        "th": "หอมทอด"
       },
       {
        "name": "Fried Chicken Cartilage",
+       "wedThu": true,
        "th": "เอ็นข้อไก่ทอด",
        "price": 120
       },
       {
        "name": "Fried Chicken Cartilage Naem",
+       "wedThu": true,
        "th": "แหนมเอ็นข้อไก่ทอด",
        "price": 120
       }
@@ -113,26 +122,31 @@
   {
    "id": "side",
    "title": "Side Dish",
+   "wedThuOnly": true,
    "groups": [
     {
      "items": [
       {
        "name": "Butter-Grilled Mushrooms",
+       "wedThu": true,
        "th": "เห็ดย่างเนย",
        "price": 90
       },
       {
        "name": "BBQ Chicken Wings (5 Pcs.)",
+       "wedThu": true,
        "price": 150,
        "th": "ปีกไก่บาร์บีคิว"
       },
       {
        "name": "8pcs Fried chicken wings with Fish sauce",
+       "wedThu": true,
        "th": "ปีกไก่เจ้าคุณปู่",
        "price": 150
       },
       {
        "name": "Butter-Grilled Shrimp",
+       "wedThu": true,
        "th": "กุ้งย่างเนย",
        "price": 180
       },
@@ -148,6 +162,7 @@
       },
       {
        "name": "Baked Spinach Cheese & Bacon",
+       "wedThu": true,
        "price": 135,
        "th": "ผักโขมอบชีส"
       },
@@ -158,6 +173,7 @@
       },
       {
        "name": "Sausage spicy salad",
+       "wedThu": true,
        "th": "ยำไส้กรอก",
        "price": 220
       },
@@ -173,11 +189,13 @@
   {
    "id": "main",
    "title": "Main",
+   "wedThuOnly": true,
    "groups": [
     {
      "items": [
       {
        "name": "Mixed Grilled Sausages (Pork & Chicken) (5 Pcs)",
+       "wedThu": true,
        "price": 300,
        "th": "ไส้กรอกรวมย่าง (หมู&ไก่)"
       },

@@ -10,7 +10,8 @@
      All names and prices live in text-menu/menu.json. Keep both file names
      unchanged so the printed QR keeps working.
      Food tabs (Bites, Side Dish, Main, Dimsum) are links to #<section id>: the
-     page then shows only that menu.json section. No # = the whole menu. -->
+     page then shows only that menu.json section. No # = the whole menu.
+     On Wed-Thu the food sections show a shorter list: see ../menu-set.js. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&family=Sarabun:wght@400&display=swap" rel="stylesheet">
@@ -70,6 +71,7 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color
 <main id="menu"><div class="state">Loading…</div></main>
 <footer><div class="vat" id="foot"></div><div style="margin-top:6px">Prices in THB</div></footer>
 
+<script src="../menu-set.js?v=1" data-menu-page="../staff/"></script>
 <script>
 (function(){
   var DATA = 'menu.json';
@@ -102,7 +104,7 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color
           sec.appendChild(h3);
         }
         (g.items||[]).forEach(function(it){
-          if(it.hidden) return;
+          if(it.hidden || !MenuSet.shows(it,s)) return;
           var row=el('div','item'), t=el('div','txt');
           t.appendChild(el('div','nm',it.name));
           if(it.th) t.appendChild(el('div','th',it.th));

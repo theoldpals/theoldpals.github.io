@@ -20,6 +20,7 @@
   //   sections[].hidden  true hides a whole section (e.g. a past seasonal
   //                promotion) without deleting it; "emptyText" is shown
   //                when nothing is left
+  //   wedThu       false hides it on Wednesday and Thursday (promotions; see menu-set.js)
   //   was          old price, shown crossed out before the price (promotions)
   //   description  paragraph on the tap card (optional)
   //   ingredients  [{"en": "Gin", "ml": 45}, ...] (optional;
@@ -56,7 +57,7 @@
     if (data.title) document.title = 'The Old Pals — ' + data.title;
     var hiddenSec = {};
     (data.sections || []).forEach(function(s){ if (s && s.hidden) hiddenSec[s.id] = true; });
-    var items = (data.items || []).filter(function(it){ return it && !it.hidden && !hiddenSec[it.section]; });
+    var items = (data.items || []).filter(function(it){ return it && !it.hidden && !hiddenSec[it.section] && (!window.MenuSet || MenuSet.shows(it)); });
     if (!items.length){ bar.innerHTML = '<div class="state"></div>'; bar.firstChild.textContent = data.emptyText || 'No cocktails yet.'; return; }
 
     var sections = (data.sections || []).filter(function(s){ return s && !s.hidden; });
