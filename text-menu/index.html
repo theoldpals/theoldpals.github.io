@@ -8,7 +8,10 @@
 <meta name="theme-color" content="#141414">
 <!-- Text menu = the site's Menu tab (and the printed QR target https://theoldpals.github.io/text-menu/).
      All names and prices live in text-menu/menu.json. Keep both file names
-     unchanged so the printed QR keeps working. -->
+     unchanged so the printed QR keeps working.
+     Food tabs (Bites, Side Dish, Main, Dimsum) are links to #<section id>: the
+     page then shows only that menu.json section. No # = the whole menu.
+     On Wed-Thu the food sections show a shorter list: see ../menu-set.js. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&family=Sarabun:wght@400&display=swap" rel="stylesheet">
@@ -37,12 +40,14 @@ h3{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 .item .pr{font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
 .prices{display:flex;font-weight:600;font-size:15px;white-space:nowrap}
 .prices small{font-weight:400;font-size:11px;color:var(--muted)}
+.note{font-family:'Inter','Sarabun',sans-serif;font-size:13px;color:var(--muted);margin:8px 0 0}
 .state{text-align:center;color:var(--muted);padding:40px 0}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 16px 30px;border-top:1px solid var(--line);max-width:760px;margin:0 auto}
 footer .vat{font-style:italic}
 nav{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap}
 nav a{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:7px 12px;border:1px solid var(--line);border-radius:999px}
 nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:600px){nav{gap:6px}nav a{letter-spacing:.08em;padding:7px 10px}}
 </style>
 </head>
 <body>
@@ -52,6 +57,10 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color
   <nav>
     <a href="./" aria-current="page">Menu</a>
     <a href="../promotion.html" hidden>Promotions</a>
+    <a href="#bites">Bites</a>
+    <a href="#side">Side Dish</a>
+    <a href="#main">Main</a>
+    <a href="#dimsum">Dimsum</a>
     <a href="../cocktail.html">Cocktails</a>
     <a href="../beer.html">Beer</a>
     <a href="../wine.html">Wine</a>
@@ -62,6 +71,7 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color
 <main id="menu"><div class="state">Loading…</div></main>
 <footer><div class="vat" id="foot"></div><div style="margin-top:6px">Prices in THB</div></footer>
 
+<script src="../menu-set.js?v=1" data-menu-page="../staff/"></script>
 <script>
 (function(){
   var DATA = 'menu.json';
@@ -84,7 +94,8 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color
     (d.sections||[]).forEach(function(s){
       if(s.hidden) return;
       var sec=el('section'); sec.id=s.id;
-      var h=el('h2',null,s.title); h.appendChild(el('small',null,'Price ('+(d.currency||'THB')+')')); sec.appendChild(h);
+      var h=el('h2',null,s.title+(s.mark||'')); h.appendChild(el('small',null,'Price ('+(d.currency||'THB')+')')); sec.appendChild(h);
+      if(s.note) sec.appendChild(el('p','note',s.note));
       (s.groups||[]).forEach(function(g){
         var cols=g.cols||s.cols;
         if(g.title||cols){
@@ -93,7 +104,7 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color
           sec.appendChild(h3);
         }
         (g.items||[]).forEach(function(it){
-          if(it.hidden) return;
+          if(it.hidden || !MenuSet.shows(it,s)) return;
           var row=el('div','item'), t=el('div','txt');
           t.appendChild(el('div','nm',it.name));
           if(it.th) t.appendChild(el('div','th',it.th));
@@ -106,7 +117,19 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color
       });
       main.appendChild(sec);
     });
+    showTab();
   }
+  // Food tabs: with #bites, #side... show that section alone, otherwise the whole menu.
+  function showTab(){
+    var links=[].slice.call(document.querySelectorAll('nav a')), id=location.hash.slice(1);
+    var tab=links.filter(function(a){return a.getAttribute('href')==='#'+id;})[0];
+    var sec=tab && document.getElementById(id);
+    [].forEach.call(document.querySelectorAll('#menu > section'),function(s){s.hidden=!!sec && s!==sec;});
+    links.forEach(function(a){a.removeAttribute('aria-current');});
+    (sec?tab:links[0]).setAttribute('aria-current','page');
+    if(sec) window.scrollTo({top:0,behavior:'instant'});
+  }
+  window.addEventListener('hashchange',showTab);
   fetch(DATA+'?v='+Math.floor(Date.now()/60000))
     .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(render)

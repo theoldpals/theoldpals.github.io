@@ -169,6 +169,7 @@
     },
     {
       "name": "Steak Lover",
+      "wedThu": false,
       "sub": "Picanha Beef Steak + Small Red Wine",
       "section": "xmas",
       "order": 1,
