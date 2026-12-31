@@ -684,6 +684,8 @@
   {
    "id": "coffee",
    "title": "Coffee",
+   "mark": "*",
+   "note": "* Night rate | ราคากลางคืน",
    "groups": [
     {
      "items": [
